@@ -12,3 +12,4 @@ Resto de instalaciones (39): Nivel 1 Alerta Verde – monitoreo preventivo.
 Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Cajamarca: 24.0° (+3.0°)
 • FLB Huancayo: 22.0° (+3.0°)
+• FLB Exp Tacna: 25.0° (-3.0°)
