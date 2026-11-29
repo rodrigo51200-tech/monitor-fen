@@ -4,147 +4,147 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 100.0,
-    "p10": 57.5625,
-    "p20": 25.03125,
-    "mm_modelos": 2.1,
+    "p1": 96.21875,
+    "p10": 43.375,
+    "p20": 17.71875,
+    "mm_modelos": 3.0,
     "gfs_mm": 0.9,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 58 %), sobre todo en la noche"
+    "frase": "Lluvia probable (96 %), moderada a fuerte (más de 10 mm: 43 %), sobre todo en la madrugada"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 96.9375,
-    "p10": 48.28125,
-    "p20": 16.71875,
-    "mm_modelos": 13.1,
+    "p1": 95.6875,
+    "p10": 40.03125,
+    "p20": 17.5,
+    "mm_modelos": 10.2,
     "gfs_mm": 5.0,
     "nivel": 2,
-    "frase": "Lluvia probable (97 %), moderada a fuerte (más de 10 mm: 48 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (96 %), moderada a fuerte (más de 10 mm: 40 %), sobre todo en la tarde"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 85.40625,
-    "p10": 45.75,
-    "p20": 19.1875,
-    "mm_modelos": 1.4,
+    "p1": 95.625,
+    "p10": 46.0625,
+    "p20": 20.625,
+    "mm_modelos": 2.6,
     "gfs_mm": 0.4,
     "nivel": 2,
-    "frase": "Lluvia probable (85 %), moderada a fuerte (más de 10 mm: 46 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (96 %), moderada a fuerte (más de 10 mm: 46 %), sobre todo en la tarde"
    }
   ],
   "P002102301": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 100.0,
-    "p10": 85.40625,
-    "p20": 57.5,
-    "mm_modelos": 10.4,
+    "p1": 98.0,
+    "p10": 63.90625,
+    "p20": 32.3125,
+    "mm_modelos": 7.6,
     "gfs_mm": 1.1,
     "nivel": 3,
-    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 58 %), sobre todo en la noche"
+    "frase": "Lluvia probable (98 %), podría ser fuerte (más de 20 mm: 32 %), sobre todo en la madrugada"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 97.625,
-    "p10": 70.59375,
-    "p20": 35.78125,
-    "mm_modelos": 14.7,
+    "p1": 98.21875,
+    "p10": 68.84375,
+    "p20": 30.75,
+    "mm_modelos": 15.2,
     "gfs_mm": 9.7,
     "nivel": 3,
-    "frase": "Lluvia probable (98 %), podría ser fuerte (más de 20 mm: 36 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (98 %), podría ser fuerte (más de 20 mm: 31 %), sobre todo en la tarde"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 93.03125,
-    "p10": 61.34375,
-    "p20": 30.15625,
-    "mm_modelos": 7.5,
+    "p1": 97.1875,
+    "p10": 60.375,
+    "p20": 37.3125,
+    "mm_modelos": 9.3,
     "gfs_mm": 0.4,
     "nivel": 3,
-    "frase": "Lluvia probable (93 %), podría ser fuerte (más de 20 mm: 30 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (97 %), podría ser fuerte (más de 20 mm: 37 %), sobre todo en la noche"
    }
   ],
   "P002100601": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 83.25,
-    "p10": 8.65625,
-    "p20": 0.96875,
-    "mm_modelos": 5.6,
+    "p1": 66.78125,
+    "p10": 2.25,
+    "p20": 0.0,
+    "mm_modelos": 5.4,
     "gfs_mm": 9.5,
     "nivel": 2,
-    "frase": "Lluvia probable (83 %), sobre todo en la madrugada"
+    "frase": "Lluvia probable (67 %), sobre todo en la madrugada"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 96.96875,
-    "p10": 60.875,
-    "p20": 12.25,
-    "mm_modelos": 10.5,
+    "p1": 98.96875,
+    "p10": 68.71875,
+    "p20": 32.0,
+    "mm_modelos": 7.8,
     "gfs_mm": 3.9,
-    "nivel": 2,
-    "frase": "Lluvia probable (97 %), moderada a fuerte (más de 10 mm: 61 %), sobre todo en la noche"
+    "nivel": 3,
+    "frase": "Lluvia probable (99 %), podría ser fuerte (más de 20 mm: 32 %), sobre todo en la noche"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 74.09375,
-    "p10": 9.9375,
-    "p20": 1.6875,
-    "mm_modelos": 5.2,
+    "p1": 82.34375,
+    "p10": 9.03125,
+    "p20": 2.125,
+    "mm_modelos": 5.4,
     "gfs_mm": 8.8,
     "nivel": 2,
-    "frase": "Lluvia probable (74 %), sobre todo en la madrugada"
+    "frase": "Lluvia probable (82 %), sobre todo en la madrugada"
    }
   ],
   "P002100701": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 97.15625,
-    "p10": 5.03125,
-    "p20": 1.21875,
-    "mm_modelos": 1.1,
+    "p1": 96.6875,
+    "p10": 2.78125,
+    "p20": 0.0,
+    "mm_modelos": 2.4,
     "gfs_mm": 0.2,
     "nivel": 2,
-    "frase": "Lluvia probable (97 %). El modelo de NOAA no prevé lluvia: hay incertidumbre"
+    "frase": "Lluvia probable (97 %), sobre todo en la madrugada. El modelo de NOAA no prevé lluvia: hay incertidumbre"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 40.0625,
-    "p20": 6.84375,
-    "mm_modelos": 4.2,
+    "p10": 35.125,
+    "p20": 9.90625,
+    "mm_modelos": 5.3,
     "gfs_mm": 3.4,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 40 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 35 %), sobre todo en la mañana"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 93.3125,
-    "p10": 2.25,
-    "p20": 0.15625,
-    "mm_modelos": 2.0,
+    "p1": 96.40625,
+    "p10": 4.90625,
+    "p20": 0.0,
+    "mm_modelos": 2.2,
     "gfs_mm": 1.9,
     "nivel": 2,
-    "frase": "Lluvia probable (93 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (96 %), sobre todo en la tarde"
    }
   ],
   "P002100801": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 14.15625,
+    "p1": 6.71875,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -155,88 +155,88 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 33.65625,
+    "p1": 10.75,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
-    "nivel": 1,
-    "frase": "Posible lluvia (34 %)"
+    "nivel": 0,
+    "frase": "Sin lluvia prevista"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 17.1875,
+    "p1": 5.96875,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.2,
     "gfs_mm": 0.2,
     "nivel": 0,
-    "frase": "Sin lluvia prevista (17 %)"
+    "frase": "Sin lluvia prevista"
    }
   ],
   "P002100901": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 98.84375,
-    "p10": 14.28125,
+    "p1": 100.0,
+    "p10": 11.15625,
     "p20": 0.28125,
-    "mm_modelos": 19.6,
+    "mm_modelos": 19.0,
     "gfs_mm": 31.6,
     "nivel": 2,
-    "frase": "Lluvia probable (99 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (100 %), sobre todo en la tarde"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 80.90625,
-    "p20": 34.90625,
-    "mm_modelos": 14.5,
+    "p10": 83.5625,
+    "p20": 37.34375,
+    "mm_modelos": 17.7,
     "gfs_mm": 11.9,
     "nivel": 3,
-    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 35 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 37 %), sobre todo en la mañana"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 97.6875,
-    "p10": 41.875,
-    "p20": 10.6875,
-    "mm_modelos": 15.0,
+    "p1": 91.78125,
+    "p10": 30.46875,
+    "p20": 4.96875,
+    "mm_modelos": 12.8,
     "gfs_mm": 12.1,
     "nivel": 2,
-    "frase": "Lluvia probable (98 %), moderada a fuerte (más de 10 mm: 42 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (92 %), moderada a fuerte (más de 10 mm: 30 %), sobre todo en la tarde"
    }
   ],
   "P002101401": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 36.46875,
+    "p1": 37.375,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.3,
+    "mm_modelos": 0.7,
     "gfs_mm": 0.1,
     "nivel": 1,
-    "frase": "Posible lluvia (36 %)"
+    "frase": "Posible lluvia (37 %)"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 90.5625,
+    "p1": 83.46875,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.9,
+    "mm_modelos": 1.0,
     "gfs_mm": 0.0,
     "nivel": 2,
-    "frase": "Lluvia probable (91 %). El modelo de NOAA no prevé lluvia: hay incertidumbre"
+    "frase": "Lluvia probable (83 %), sobre todo en la madrugada. El modelo de NOAA no prevé lluvia: hay incertidumbre"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 13.5,
+    "p1": 8.5,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -249,10 +249,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 3.3125,
+    "p1": 0.0,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.1,
+    "mm_modelos": 0.0,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -260,10 +260,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 14.15625,
+    "p1": 6.34375,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.2,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -271,7 +271,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 0.0,
+    "p1": 1.0,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.0,
@@ -285,34 +285,34 @@
     "dia": "Hoy",
     "desde": "29/11 07:00",
     "p1": 100.0,
-    "p10": 60.84375,
-    "p20": 12.6875,
-    "mm_modelos": 9.0,
+    "p10": 52.25,
+    "p20": 11.03125,
+    "mm_modelos": 9.8,
     "gfs_mm": 4.4,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 61 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 52 %), sobre todo en la mañana"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 89.15625,
-    "p20": 50.53125,
-    "mm_modelos": 17.4,
+    "p10": 85.46875,
+    "p20": 31.625,
+    "mm_modelos": 15.5,
     "gfs_mm": 15.4,
     "nivel": 3,
-    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 51 %), sobre todo en la noche"
+    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 32 %), sobre todo en la noche"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 98.40625,
-    "p10": 71.03125,
-    "p20": 16.4375,
-    "mm_modelos": 24.5,
+    "p1": 98.90625,
+    "p10": 79.53125,
+    "p20": 26.03125,
+    "mm_modelos": 21.4,
     "gfs_mm": 22.4,
     "nivel": 2,
-    "frase": "Lluvia probable (98 %), moderada a fuerte (más de 10 mm: 71 %), sobre todo en la noche"
+    "frase": "Lluvia probable (99 %), moderada a fuerte (más de 10 mm: 80 %), sobre todo en la noche"
    }
   ],
   "P002103301": [
@@ -320,76 +320,76 @@
     "dia": "Hoy",
     "desde": "29/11 07:00",
     "p1": 100.0,
-    "p10": 64.34375,
-    "p20": 4.15625,
-    "mm_modelos": 15.9,
+    "p10": 61.4375,
+    "p20": 6.53125,
+    "mm_modelos": 15.5,
     "gfs_mm": 17.9,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 64 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 61 %), sobre todo en la tarde"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 93.0625,
-    "p20": 53.46875,
-    "mm_modelos": 31.8,
+    "p10": 97.8125,
+    "p20": 56.96875,
+    "mm_modelos": 32.4,
     "gfs_mm": 35.2,
     "nivel": 3,
-    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 53 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 57 %), sobre todo en la tarde"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 95.0625,
-    "p10": 23.46875,
-    "p20": 2.0,
-    "mm_modelos": 6.9,
+    "p1": 92.375,
+    "p10": 6.1875,
+    "p20": 0.0,
+    "mm_modelos": 6.6,
     "gfs_mm": 7.0,
     "nivel": 2,
-    "frase": "Lluvia probable (95 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (92 %), sobre todo en la tarde"
    }
   ],
   "P002103501": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 96.34375,
-    "p10": 7.1875,
-    "p20": 1.96875,
-    "mm_modelos": 9.4,
+    "p1": 84.84375,
+    "p10": 3.53125,
+    "p20": 0.0,
+    "mm_modelos": 7.5,
     "gfs_mm": 11.9,
     "nivel": 2,
-    "frase": "Lluvia probable (96 %), sobre todo en la tarde"
+    "frase": "Lluvia probable (85 %), sobre todo en la madrugada"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 99.96875,
-    "p10": 60.3125,
-    "p20": 14.6875,
-    "mm_modelos": 17.6,
+    "p1": 100.0,
+    "p10": 71.46875,
+    "p20": 16.96875,
+    "mm_modelos": 16.9,
     "gfs_mm": 24.1,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 60 %), sobre todo en la noche"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 71 %), sobre todo en la noche"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 98.34375,
-    "p10": 51.25,
-    "p20": 12.65625,
-    "mm_modelos": 19.6,
+    "p1": 99.96875,
+    "p10": 43.71875,
+    "p20": 3.96875,
+    "mm_modelos": 16.4,
     "gfs_mm": 24.2,
     "nivel": 2,
-    "frase": "Lluvia probable (98 %), moderada a fuerte (más de 10 mm: 51 %), sobre todo en la madrugada"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 44 %), sobre todo en la madrugada"
    }
   ],
   "P002102701": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 20.78125,
+    "p1": 21.40625,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.7,
@@ -400,18 +400,18 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 21.8125,
+    "p1": 19.09375,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.0,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
     "nivel": 0,
-    "frase": "Sin lluvia prevista (22 %)"
+    "frase": "Sin lluvia prevista (19 %)"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.0,
+    "p1": 6.0,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -424,7 +424,7 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 20.78125,
+    "p1": 21.40625,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.7,
@@ -435,18 +435,18 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 21.8125,
+    "p1": 19.09375,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.0,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
     "nivel": 0,
-    "frase": "Sin lluvia prevista (22 %)"
+    "frase": "Sin lluvia prevista (19 %)"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.0,
+    "p1": 6.0,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -459,45 +459,45 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 95.125,
-    "p10": 5.90625,
+    "p1": 93.40625,
+    "p10": 13.125,
     "p20": 0.0,
-    "mm_modelos": 5.5,
+    "mm_modelos": 8.2,
     "gfs_mm": 4.5,
     "nivel": 2,
-    "frase": "Lluvia probable (95 %), sobre todo en la noche"
+    "frase": "Lluvia probable (93 %), sobre todo en la noche"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 43.53125,
-    "p20": 5.96875,
-    "mm_modelos": 8.0,
+    "p10": 64.90625,
+    "p20": 8.15625,
+    "mm_modelos": 7.3,
     "gfs_mm": 3.1,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 44 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 65 %), sobre todo en la noche"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 99.0625,
-    "p10": 40.09375,
-    "p20": 5.25,
-    "mm_modelos": 9.5,
+    "p1": 96.09375,
+    "p10": 40.5625,
+    "p20": 0.0,
+    "mm_modelos": 7.8,
     "gfs_mm": 7.0,
     "nivel": 2,
-    "frase": "Lluvia probable (99 %), moderada a fuerte (más de 10 mm: 40 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (96 %), moderada a fuerte (más de 10 mm: 41 %), sobre todo en la tarde"
    }
   ],
   "P002102901": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -505,10 +505,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -516,7 +516,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -529,35 +529,35 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 98.0625,
-    "p10": 48.90625,
-    "p20": 6.625,
-    "mm_modelos": 7.4,
+    "p1": 86.71875,
+    "p10": 33.09375,
+    "p20": 8.0625,
+    "mm_modelos": 4.9,
     "gfs_mm": 0.1,
     "nivel": 2,
-    "frase": "Lluvia probable (98 %), moderada a fuerte (más de 10 mm: 49 %), sobre todo en la noche. El modelo de NOAA no prevé lluvia: hay incertidumbre"
+    "frase": "Lluvia probable (87 %), moderada a fuerte (más de 10 mm: 33 %), sobre todo en la madrugada. El modelo de NOAA no prevé lluvia: hay incertidumbre"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 54.34375,
-    "p20": 13.0625,
-    "mm_modelos": 15.3,
+    "p10": 46.46875,
+    "p20": 4.71875,
+    "mm_modelos": 12.0,
     "gfs_mm": 18.1,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 54 %), sobre todo en la madrugada"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 46 %), sobre todo en la noche"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 98.3125,
-    "p10": 29.96875,
-    "p20": 6.0,
-    "mm_modelos": 8.9,
+    "p1": 100.0,
+    "p10": 29.90625,
+    "p20": 3.375,
+    "mm_modelos": 7.6,
     "gfs_mm": 6.2,
     "nivel": 2,
-    "frase": "Lluvia probable (98 %), sobre todo en la madrugada"
+    "frase": "Lluvia probable (100 %), sobre todo en la mañana"
    }
   ],
   "P004101301": [
@@ -565,34 +565,34 @@
     "dia": "Hoy",
     "desde": "29/11 07:00",
     "p1": 100.0,
-    "p10": 66.5625,
-    "p20": 21.90625,
-    "mm_modelos": 8.9,
+    "p10": 57.0625,
+    "p20": 14.8125,
+    "mm_modelos": 7.8,
     "gfs_mm": 3.2,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 67 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 57 %), sobre todo en la madrugada"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
     "p1": 100.0,
-    "p10": 56.09375,
-    "p20": 7.25,
-    "mm_modelos": 14.9,
+    "p10": 68.78125,
+    "p20": 21.53125,
+    "mm_modelos": 11.9,
     "gfs_mm": 15.2,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 56 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 69 %), sobre todo en la mañana"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 99.625,
-    "p10": 61.84375,
-    "p20": 18.6875,
-    "mm_modelos": 11.5,
+    "p1": 100.0,
+    "p10": 82.90625,
+    "p20": 36.71875,
+    "mm_modelos": 18.5,
     "gfs_mm": 5.9,
-    "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 62 %), sobre todo en la noche"
+    "nivel": 3,
+    "frase": "Lluvia probable (100 %), podría ser fuerte (más de 20 mm: 37 %), sobre todo en la madrugada"
    }
   ],
   "P004101601": [
@@ -600,34 +600,34 @@
     "dia": "Hoy",
     "desde": "29/11 07:00",
     "p1": 100.0,
-    "p10": 32.25,
-    "p20": 12.21875,
-    "mm_modelos": 10.8,
+    "p10": 50.84375,
+    "p20": 21.4375,
+    "mm_modelos": 11.7,
     "gfs_mm": 5.5,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 32 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 51 %), sobre todo en la mañana"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 98.03125,
-    "p10": 21.03125,
-    "p20": 4.03125,
-    "mm_modelos": 6.2,
+    "p1": 99.5,
+    "p10": 30.78125,
+    "p20": 8.625,
+    "mm_modelos": 7.8,
     "gfs_mm": 6.8,
     "nivel": 2,
-    "frase": "Lluvia probable (98 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 31 %), sobre todo en la mañana"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
     "p1": 100.0,
-    "p10": 78.96875,
-    "p20": 20.46875,
-    "mm_modelos": 9.4,
+    "p10": 83.90625,
+    "p20": 28.5625,
+    "mm_modelos": 14.5,
     "gfs_mm": 10.5,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 79 %), sobre todo en la noche"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 84 %), sobre todo en la noche"
    }
   ],
   "P004103901": [
@@ -635,44 +635,44 @@
     "dia": "Hoy",
     "desde": "29/11 07:00",
     "p1": 100.0,
-    "p10": 67.25,
-    "p20": 23.4375,
-    "mm_modelos": 13.6,
+    "p10": 44.34375,
+    "p20": 8.3125,
+    "mm_modelos": 13.3,
     "gfs_mm": 19.3,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 67 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 44 %), sobre todo en la mañana"
    },
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 100.0,
-    "p10": 46.875,
-    "p20": 15.15625,
-    "mm_modelos": 11.9,
+    "p1": 98.21875,
+    "p10": 41.40625,
+    "p20": 5.84375,
+    "mm_modelos": 13.1,
     "gfs_mm": 19.1,
     "nivel": 2,
-    "frase": "Lluvia probable (100 %), moderada a fuerte (más de 10 mm: 47 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (98 %), moderada a fuerte (más de 10 mm: 41 %), sobre todo en la mañana"
    },
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 94.46875,
-    "p10": 21.5,
-    "p20": 2.0625,
-    "mm_modelos": 5.1,
+    "p1": 98.15625,
+    "p10": 20.90625,
+    "p20": 4.46875,
+    "mm_modelos": 6.9,
     "gfs_mm": 7.9,
     "nivel": 2,
-    "frase": "Lluvia probable (94 %), sobre todo en la mañana"
+    "frase": "Lluvia probable (98 %), sobre todo en la mañana"
    }
   ],
   "CD-LURIN": [
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 60.90625,
+    "p1": 76.03125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 1.0,
+    "mm_modelos": 1.2,
     "gfs_mm": 0.4,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -680,8 +680,8 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 86.03125,
-    "p10": 0.90625,
+    "p1": 79.46875,
+    "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 1.2,
     "gfs_mm": 0.2,
@@ -691,10 +691,10 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 38.6875,
-    "p10": 0.5,
+    "p1": 34.625,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 1.0,
+    "mm_modelos": 0.7,
     "gfs_mm": 0.2,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -704,7 +704,7 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 57.59375,
+    "p1": 50.3125,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.9,
@@ -715,10 +715,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 76.5,
+    "p1": 69.28125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.9,
+    "mm_modelos": 1.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -726,10 +726,10 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 29.78125,
+    "p1": 31.71875,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.5,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -739,10 +739,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -750,10 +750,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -761,7 +761,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -774,10 +774,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -785,10 +785,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -796,7 +796,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -809,10 +809,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -820,10 +820,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -831,7 +831,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -844,10 +844,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -855,10 +855,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -866,7 +866,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -879,10 +879,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -890,10 +890,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -901,7 +901,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -914,10 +914,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -925,10 +925,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -936,7 +936,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -949,7 +949,7 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 57.59375,
+    "p1": 50.3125,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.9,
@@ -960,10 +960,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 76.5,
+    "p1": 69.28125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.9,
+    "mm_modelos": 1.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -971,10 +971,10 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 29.78125,
+    "p1": 31.71875,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.5,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -984,7 +984,7 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 57.59375,
+    "p1": 50.3125,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.9,
@@ -995,10 +995,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 76.5,
+    "p1": 69.28125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.9,
+    "mm_modelos": 1.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1006,10 +1006,10 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 29.78125,
+    "p1": 31.71875,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.5,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1019,10 +1019,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1030,10 +1030,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1041,7 +1041,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1054,10 +1054,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1065,10 +1065,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1076,7 +1076,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1089,10 +1089,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1100,10 +1100,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1111,7 +1111,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1124,10 +1124,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1135,10 +1135,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1146,7 +1146,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1159,10 +1159,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1170,10 +1170,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1181,7 +1181,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1194,10 +1194,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1205,10 +1205,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1216,7 +1216,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1229,10 +1229,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1240,10 +1240,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1251,7 +1251,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1264,10 +1264,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1275,10 +1275,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1286,7 +1286,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1299,10 +1299,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1310,10 +1310,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1321,7 +1321,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1334,10 +1334,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1345,10 +1345,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1356,7 +1356,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1369,10 +1369,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 48.125,
-    "p10": 0.15625,
+    "p1": 48.21875,
+    "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.8,
     "gfs_mm": 0.1,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1380,10 +1380,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 70.15625,
+    "p1": 49.3125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.7,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1391,7 +1391,7 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 2.25,
+    "p1": 4.34375,
     "p10": 0.0,
     "p20": 0.0,
     "mm_modelos": 0.1,
@@ -1404,10 +1404,10 @@
    {
     "dia": "Hoy",
     "desde": "29/11 07:00",
-    "p1": 36.25,
+    "p1": 49.75,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.4,
+    "mm_modelos": 0.5,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1415,10 +1415,10 @@
    {
     "dia": "Mañana",
     "desde": "30/11 07:00",
-    "p1": 52.625,
+    "p1": 72.28125,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.6,
+    "mm_modelos": 0.9,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1426,10 +1426,10 @@
    {
     "dia": "Mar 1",
     "desde": "01/12 07:00",
-    "p1": 0.0,
+    "p1": 4.0625,
     "p10": 0.0,
     "p20": 0.0,
-    "mm_modelos": 0.1,
+    "mm_modelos": 0.3,
     "gfs_mm": 0.0,
     "nivel": 0,
     "frase": "Sin lluvia prevista"
@@ -1437,7 +1437,7 @@
   ]
  },
  "fuentes": {
-  "ecmwf": "29/11 00 UTC",
+  "ecmwf": "29/11 12 UTC",
   "gfs": "29/11 12 UTC"
  },
  "error_lluvia": "",
@@ -1446,6 +1446,6 @@
   "objetivo": "2026-11-30",
   "frase": "El pronóstico de garúa para mañana temprano se publica en la actualización de las 8 p. m., con las observaciones de la tarde."
  },
- "franja": "2026-11-29 12:00",
- "calculado": "29/11 12:13"
+ "franja": "2026-11-29 16:00",
+ "calculado": "29/11 16:02"
 }
