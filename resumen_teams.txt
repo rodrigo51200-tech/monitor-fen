@@ -15,3 +15,6 @@ Instalaciones sobre Nivel 1 (9):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 9 km de la tienda (Chorrillos).
 
 Resto de instalaciones (32): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Exp Huaraz: 18.0° (+3.6°)
