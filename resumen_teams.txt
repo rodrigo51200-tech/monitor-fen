@@ -17,6 +17,8 @@ Instalaciones sobre Nivel 1 (9):
 Resto de instalaciones (32): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Piura Centro: 29.0° (-4.0°)
+• FLB Piura Mall Open: 29.0° (-4.0°)
 • FLB Huancayo: 20.0° (+3.0°)
 • FLB Exp Huaraz: 24.0° (+9.6°)
 • FLB Iquitos: 30.0° (-3.0°)
