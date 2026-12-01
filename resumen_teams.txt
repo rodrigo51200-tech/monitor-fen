@@ -1,5 +1,5 @@
 🌊 Monitor FEN · 01/12/2026
-Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 30 Noviembre, 2026)
+Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
@@ -18,4 +18,6 @@ Instalaciones sobre Nivel 1 (10):
 Resto de instalaciones (31): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Tarapoto: 31.0° (+3.0°)
+• FLB Piura Centro: 30.0° (+3.0°)
+• FLB Piura Mall Open: 30.0° (+3.0°)
+• FLB Tarapoto: 32.0° (+4.0°)
