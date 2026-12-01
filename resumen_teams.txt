@@ -18,8 +18,8 @@ Instalaciones sobre Nivel 1 (10):
 Resto de instalaciones (31): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 31.0° (+4.0°)
-• FLB Piura Mall Open: 31.0° (+4.0°)
+• FLB Piura Centro: 32.0° (+5.0°)
+• FLB Piura Mall Open: 32.0° (+5.0°)
 • FLB Arequipa (Cayma): 21.0° (-3.0°)
 • FLB Porongoche: 21.0° (-3.0°)
 • FLB Iquitos: 33.0° (+3.0°)
