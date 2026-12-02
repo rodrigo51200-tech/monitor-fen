@@ -3,10 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (2):
-▲ FLB Arequipa (Cayma): Nivel 1 → Nivel 2 Alerta Amarilla – 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
-▲ FLB Porongoche: Nivel 1 → Nivel 2 Alerta Amarilla – 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
-
 Instalaciones sobre Nivel 1 (15):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/12 21:45 (último reporte: 01/12 21:45): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/12 21:45 (último reporte: 01/12 21:45): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
@@ -27,4 +23,12 @@ Instalaciones sobre Nivel 1 (15):
 Resto de instalaciones (26): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Cajamarca: 22.0° (+3.0°)
+• FLB Piura Centro: 35.6° (+3.6°)
+• FLB Piura Mall Open: 35.6° (+3.6°)
+• FLB Chimbote: 33.5° (+4.5°)
+• FLB Canete MP: 31.5° (+6.0°)
+• FLB Ica Mall: 35.8° (+6.8°)
+• FLB Exp Huaraz: 19.1° (-4.9°)
+• FLB Exp.Ayacucho: 29.1° (+4.1°)
+• FLB Arequipa (Cayma): 25.0° (+4.0°)
+• FLB Porongoche: 25.2° (+4.2°)
