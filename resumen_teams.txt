@@ -1,4 +1,4 @@
-🌊 Monitor FEN · 01/12/2026
+🌊 Monitor FEN · 02/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
@@ -17,11 +17,3 @@ Instalaciones sobre Nivel 1 (11):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por inundacion por desborde de rio a 9 km de la tienda (Chorrillos).
 
 Resto de instalaciones (30): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 32.0° (+5.0°)
-• FLB Piura Mall Open: 32.0° (+5.0°)
-• FLB Arequipa (Cayma): 21.0° (-3.0°)
-• FLB Porongoche: 21.0° (-3.0°)
-• FLB Iquitos: 33.0° (+3.0°)
-• FLB Tarapoto: 33.0° (+5.0°)
