@@ -1,4 +1,4 @@
-🌊 Monitor FEN · 02/12/2026
+🌊 Monitor FEN · 03/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
@@ -35,14 +35,3 @@ Instalaciones sobre Nivel 1 (29):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (12): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 35.6° (+3.6°)
-• FLB Piura Mall Open: 35.6° (+3.6°)
-• FLB Chimbote: 33.5° (+4.5°)
-• FLB Canete MP: 31.5° (+6.0°)
-• FLB Ica Mall: 35.8° (+6.8°)
-• FLB Exp Huaraz: 19.1° (-4.9°)
-• FLB Exp.Ayacucho: 29.1° (+4.1°)
-• FLB Arequipa (Cayma): 25.0° (+4.0°)
-• FLB Porongoche: 25.2° (+4.2°)
