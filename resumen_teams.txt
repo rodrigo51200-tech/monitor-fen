@@ -6,7 +6,7 @@ Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 Instalaciones sobre Nivel 1 (29):
 • FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 03/12 16:18 (último reporte: 02/12 16:18): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 04/12 06:05 (último reporte: 03/12 06:05): Reporte de emergencia de INDECI por lluvias intensas en el distrito de la tienda.
-• FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 04/12 12:45 (último reporte: 03/12 12:45): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 04/12 10:45 (último reporte: 03/12 10:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -37,5 +37,17 @@ Instalaciones sobre Nivel 1 (29):
 Resto de instalaciones (12): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Ica Mall: 32.4° (-3.4°)
-• FLB Exp Tacna: 29.2° (+3.2°)
+• FLB Chimbote: 30.0° (-3.5°)
+• FLB Cajamarca: 24.0° (+3.6°)
+• FLB Canete MP: 24.7° (-6.8°)
+• FLB Ica Mall: 28.0° (-7.8°)
+• FLB Exp Huaraz: 25.0° (+5.9°)
+• FLB Exp.Ayacucho: 25.0° (-4.1°)
+• CD Lurín: 29.0° (-3.1°)
+• CD Villa El Salvador: 29.0° (-3.1°)
+• FLB Santa Anita: 29.0° (-3.1°)
+• FLB Puruchuco: 29.0° (-3.1°)
+• FLB Mall del Sur: 29.0° (-3.1°)
+• FLB Atocongo: 29.0° (-3.1°)
+• FLB Jockey Plaza: 29.0° (-3.1°)
+• FLB MOLINA: 29.0° (-3.1°)
