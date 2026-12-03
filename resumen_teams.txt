@@ -37,5 +37,16 @@ Instalaciones sobre Nivel 1 (29):
 Resto de instalaciones (12): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Ica Mall: 32.4° (-3.4°)
-• FLB Exp Tacna: 29.2° (+3.2°)
+• FLB Chimbote: 30.0° (-3.5°)
+• FLB Canete MP: 24.7° (-6.8°)
+• FLB Ica Mall: 28.0° (-7.8°)
+• FLB Exp Huaraz: 23.0° (+3.9°)
+• FLB Exp.Ayacucho: 24.0° (-5.1°)
+• CD Lurín: 29.0° (-3.1°)
+• CD Villa El Salvador: 29.0° (-3.1°)
+• FLB Santa Anita: 29.0° (-3.1°)
+• FLB Puruchuco: 29.0° (-3.1°)
+• FLB Mall del Sur: 29.0° (-3.1°)
+• FLB Atocongo: 29.0° (-3.1°)
+• FLB Jockey Plaza: 29.0° (-3.1°)
+• FLB MOLINA: 29.0° (-3.1°)
