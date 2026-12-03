@@ -37,12 +37,5 @@ Instalaciones sobre Nivel 1 (29):
 Resto de instalaciones (12): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 32.0° (-3.6°)
-• FLB Piura Mall Open: 32.0° (-3.6°)
-• FLB Chimbote: 30.0° (-3.5°)
-• FLB Cajamarca: 25.0° (+4.6°)
-• FLB Canete MP: 24.7° (-6.8°)
-• FLB Ica Mall: 28.0° (-7.8°)
-• FLB Exp Huaraz: 25.0° (+5.9°)
-• FLB Arequipa (Cayma): 22.0° (-3.0°)
-• FLB Porongoche: 22.0° (-3.2°)
+• FLB Ica Mall: 32.4° (-3.4°)
+• FLB Exp Tacna: 29.2° (+3.2°)
