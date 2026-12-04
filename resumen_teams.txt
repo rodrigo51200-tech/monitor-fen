@@ -36,3 +36,11 @@ Instalaciones sobre Nivel 1 (30):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (11): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Huancayo: 25.0° (+3.0°)
+• FLB Angamos: 26.6° (-4.6°)
+• FLB Miraflores: 26.6° (-4.6°)
+• FLB Salaverry: 26.6° (-4.6°)
+• FLB San Isidro: 26.6° (-4.6°)
+• Oficinas SF San Isidro: 26.6° (-4.6°)
