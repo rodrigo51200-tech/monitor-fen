@@ -1,4 +1,4 @@
-🌊 Monitor FEN · 03/12/2026
+🌊 Monitor FEN · 04/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
@@ -36,7 +36,3 @@ Instalaciones sobre Nivel 1 (30):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (11): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Ica Mall: 32.4° (-3.4°)
-• FLB Exp Tacna: 29.2° (+3.2°)
