@@ -3,14 +3,16 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-Instalaciones sobre Nivel 1 (14):
+🔔 Cambios desde la última actualización (2):
+▼ FLB Chiclayo Mall: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
+▼ FLB Trujillo CC: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
+
+Instalaciones sobre Nivel 1 (12):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 4 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 4 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
 • FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 05/12 23:41 (último reporte: 04/12 23:41): Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso rojo de SENAMHI.
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Reporte de emergencia de INDECI por lluvias intensas en el distrito de la tienda.
-• FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 05/12 11:57 (último reporte: 04/12 11:57): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 05/12 11:57 (último reporte: 04/12 11:57): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -19,16 +21,21 @@ Instalaciones sobre Nivel 1 (14):
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
 
-Resto de instalaciones (27): Nivel 1 Alerta Verde – monitoreo preventivo.
+Resto de instalaciones (29): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Trujillo CC: 29.0° (-3.8°)
-• FLB Chimbote: 30.0° (-4.2°)
-• FLB Cajamarca: 21.0° (-3.4°)
-• FLB Canete MP: 24.9° (-7.0°)
-• FLB Ica Mall: 28.3° (-5.5°)
-• FLB Huancayo: 18.0° (-7.0°)
-• FLB Exp.Ayacucho: 21.0° (-10.5°)
-• FLB Pucallpa: 27.0° (-6.7°)
-• FLB Huanuco Op: 26.0° (-3.5°)
-• FLB Tarapoto: 28.0° (-6.0°)
+• FLB Huancayo: 16.2° (-8.8°)
+• FLB Exp Huaraz: 20.0° (-3.1°)
+• FLB Exp.Ayacucho: 23.7° (-7.8°)
+• FLB Cusco: 19.0° (-4.2°)
+• FLB Pucallpa: 25.1° (-8.6°)
+• FLB Huanuco Op: 25.5° (-4.0°)
+• FLB Tarapoto: 31.0° (-3.0°)
+• CD Lurín: 28.3° (-5.1°)
+• CD Villa El Salvador: 28.3° (-5.1°)
+• FLB Santa Anita: 28.3° (-5.1°)
+• FLB Puruchuco: 28.3° (-5.1°)
+• FLB Mall del Sur: 28.3° (-5.1°)
+• FLB Atocongo: 28.3° (-5.1°)
+• FLB Jockey Plaza: 28.3° (-5.1°)
+• FLB MOLINA: 28.3° (-5.1°)
