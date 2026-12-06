@@ -3,15 +3,18 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
+🔔 Cambios desde la última actualización (1):
+▼ FLB Iquitos: Nivel 3 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+
 Instalaciones sobre Nivel 1 (14):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
-• FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 05/12 23:41 (último reporte: 04/12 23:41): Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso rojo de SENAMHI.
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 06/12 18:23 (último reporte: 05/12 18:23): Reporte de emergencia de INDECI por lluvias intensas en el distrito de la tienda.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
