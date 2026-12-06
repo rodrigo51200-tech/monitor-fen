@@ -31,4 +31,5 @@ Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Exp.Ayacucho: 29.5° (+5.8°)
 • FLB Cusco: 25.0° (+6.0°)
 • FLB Iquitos: 27.0° (-4.6°)
+• FLB Pucallpa: 29.2° (+4.1°)
 • FLB Exp Tacna: 23.2° (-5.2°)
