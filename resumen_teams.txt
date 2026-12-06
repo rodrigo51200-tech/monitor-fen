@@ -3,7 +3,10 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-Instalaciones sobre Nivel 1 (23):
+🔔 Cambios desde la última actualización (1):
+▲ FLB Cusco: Nivel 1 → Nivel 2 Alerta Amarilla – 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
+
+Instalaciones sobre Nivel 1 (24):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 06/12 18:23 (último reporte: 05/12 18:23): Reporte de emergencia de INDECI por lluvias intensas en el distrito de la tienda.
@@ -17,6 +20,7 @@ Instalaciones sobre Nivel 1 (23):
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Mall del Sur (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -28,7 +32,7 @@ Instalaciones sobre Nivel 1 (23):
 • FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
-Resto de instalaciones (18): Nivel 1 Alerta Verde – monitoreo preventivo.
+Resto de instalaciones (17): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Piura Centro: 29.2° (-5.8°)
