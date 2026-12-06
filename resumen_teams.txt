@@ -20,3 +20,15 @@ Instalaciones sobre Nivel 1 (14):
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (27): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Piura Centro: 29.2° (-5.8°)
+• FLB Piura Mall Open: 29.2° (-5.8°)
+• FLB Chiclayo Mall: 29.6° (-3.1°)
+• FLB Ica Mall: 35.7° (+3.7°)
+• FLB Huancayo: 21.4° (+5.2°)
+• FLB Exp Huaraz: 14.9° (-5.1°)
+• FLB Exp.Ayacucho: 29.5° (+5.8°)
+• FLB Cusco: 25.0° (+6.0°)
+• FLB Iquitos: 27.0° (-4.6°)
+• FLB Exp Tacna: 23.2° (-5.2°)
