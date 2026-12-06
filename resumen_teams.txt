@@ -3,22 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (14):
-▲ FLB Exp.Ayacucho: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Huanuco Op: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ CD Lurín: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ CD Villa El Salvador: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Bellavista: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB San Miguel: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Mall del Sur: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Atocongo: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Centro Civico: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Angamos: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Miraflores: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Salaverry: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB San Isidro: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ Oficinas SF San Isidro: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-
 Instalaciones sobre Nivel 1 (23):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
@@ -50,10 +34,18 @@ Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Piura Centro: 29.2° (-5.8°)
 • FLB Piura Mall Open: 29.2° (-5.8°)
 • FLB Chiclayo Mall: 29.6° (-3.1°)
-• FLB Ica Mall: 35.7° (+3.7°)
+• FLB Ica Mall: 35.6° (+3.6°)
 • FLB Huancayo: 21.4° (+5.2°)
 • FLB Exp.Ayacucho: 29.5° (+5.8°)
 • FLB Cusco: 25.0° (+6.0°)
-• FLB Iquitos: 25.6° (-6.0°)
+• FLB Iquitos: 27.0° (-4.6°)
 • FLB Pucallpa: 29.2° (+4.1°)
+• CD Lurín: 32.8° (+4.5°)
+• CD Villa El Salvador: 32.8° (+4.5°)
+• FLB Santa Anita: 32.8° (+4.5°)
+• FLB Puruchuco: 32.8° (+4.5°)
+• FLB Mall del Sur: 32.8° (+4.5°)
+• FLB Atocongo: 32.8° (+4.5°)
+• FLB Jockey Plaza: 32.8° (+4.5°)
+• FLB MOLINA: 32.8° (+4.5°)
 • FLB Exp Tacna: 23.2° (-5.2°)
