@@ -1,10 +1,7 @@
-🌊 Monitor FEN · 05/12/2026
+🌊 Monitor FEN · 06/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.9 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
-
-🔔 Cambios desde la última actualización (1):
-▼ FLB Iquitos: Nivel 3 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Instalaciones sobre Nivel 1 (14):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
@@ -23,20 +20,3 @@ Instalaciones sobre Nivel 1 (14):
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 06/12 11:37 (último reporte: 05/12 11:37): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (27): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Huancayo: 16.2° (-8.8°)
-• FLB Exp Huaraz: 20.0° (-3.1°)
-• FLB Exp.Ayacucho: 23.7° (-7.8°)
-• FLB Cusco: 19.0° (-4.2°)
-• FLB Pucallpa: 25.1° (-8.6°)
-• FLB Huanuco Op: 25.5° (-4.0°)
-• FLB Tarapoto: 31.0° (-3.0°)
-• CD Lurín: 28.3° (-5.1°)
-• CD Villa El Salvador: 28.3° (-5.1°)
-• FLB Santa Anita: 28.3° (-5.1°)
-• FLB Puruchuco: 28.3° (-5.1°)
-• FLB Mall del Sur: 28.3° (-5.1°)
-• FLB Atocongo: 28.3° (-5.1°)
-• FLB Jockey Plaza: 28.3° (-5.1°)
-• FLB MOLINA: 28.3° (-5.1°)
