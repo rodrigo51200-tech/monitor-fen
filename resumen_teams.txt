@@ -30,3 +30,18 @@ Instalaciones sobre Nivel 1 (24):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 07/12 23:33 (último reporte: 06/12 23:33): Reporte de emergencia de INDECI por lluvias intensas a 3 km de la tienda (Pocollay).
 
 Resto de instalaciones (17): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Piura Centro: 33.0° (+3.8°)
+• FLB Piura Mall Open: 33.0° (+3.8°)
+• FLB Chimbote: 26.3° (-4.7°)
+• FLB Canete MP: 24.9° (-6.3°)
+• FLB Ica Mall: 28.3° (-7.3°)
+• FLB Exp Huaraz: 13.0° (-7.5°)
+• FLB Exp.Ayacucho: 26.0° (-3.5°)
+• FLB Arequipa (Cayma): 21.0° (-5.0°)
+• FLB Porongoche: 21.0° (-5.0°)
+• FLB Iquitos: 31.0° (+4.0°)
+• FLB Pucallpa: 33.0° (+3.8°)
+• FLB Tarapoto: 34.0° (+3.6°)
+• FLB Exp Tacna: 27.0° (+3.8°)
