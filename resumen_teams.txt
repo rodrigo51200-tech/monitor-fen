@@ -40,19 +40,5 @@ Instalaciones sobre Nivel 1 (32):
 Resto de instalaciones (9): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 34.6° (+3.4°)
-• FLB Exp.Ayacucho: 22.4° (-9.6°)
+• FLB Chimbote: 34.5° (+3.3°)
 • FLB Cusco: 21.8° (-3.8°)
-• CD Lurín: 26.0° (-6.3°)
-• CD Villa El Salvador: 26.0° (-6.3°)
-• FLB Santa Anita: 26.0° (-6.3°)
-• FLB Puruchuco: 26.0° (-6.3°)
-• FLB Mall del Sur: 26.0° (-6.3°)
-• FLB Atocongo: 26.0° (-6.3°)
-• FLB Angamos: 26.6° (-4.8°)
-• FLB Miraflores: 26.6° (-4.8°)
-• FLB Salaverry: 26.6° (-4.8°)
-• FLB Jockey Plaza: 26.0° (-6.3°)
-• FLB San Isidro: 26.6° (-4.8°)
-• Oficinas SF San Isidro: 26.6° (-4.8°)
-• FLB MOLINA: 26.0° (-6.3°)
