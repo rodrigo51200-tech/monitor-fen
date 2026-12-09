@@ -38,3 +38,23 @@ Instalaciones sobre Nivel 1 (32):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (9): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Huancayo: 24.8° (+4.2°)
+• FLB Exp Huaraz: 17.0° (-3.1°)
+• FLB Exp.Ayacucho: 23.0° (-8.0°)
+• FLB Cusco: 26.0° (+4.2°)
+• FLB Huanuco Op: 24.7° (-4.9°)
+• CD Lurín: 25.3° (-7.3°)
+• CD Villa El Salvador: 25.3° (-7.3°)
+• FLB Santa Anita: 25.3° (-7.3°)
+• FLB Puruchuco: 25.3° (-7.3°)
+• FLB Mall del Sur: 25.3° (-7.3°)
+• FLB Atocongo: 25.3° (-7.3°)
+• FLB Angamos: 26.1° (-4.7°)
+• FLB Miraflores: 26.1° (-4.7°)
+• FLB Salaverry: 26.1° (-4.7°)
+• FLB Jockey Plaza: 25.3° (-7.3°)
+• FLB San Isidro: 26.1° (-4.7°)
+• Oficinas SF San Isidro: 26.1° (-4.7°)
+• FLB MOLINA: 25.3° (-7.3°)
