@@ -1,61 +1,3 @@
-2026-12-06 08:14:21 | === Inicio monitor FEN ===
-2026-12-06 08:14:23 | [OK] ENFEN
-2026-12-06 08:14:23 | [OK] NOAA Niño 1+2
-2026-12-06 08:14:24 | [OK] SENAMHI estaciones tmax_1
-2026-12-06 08:14:25 | [OK] SENAMHI estaciones tmax_2
-2026-12-06 08:14:26 | [OK] SENAMHI estaciones tmax_3
-2026-12-06 08:14:28 | [OK] SENAMHI estaciones tmax_4
-2026-12-06 08:14:29 | [OK] SENAMHI estaciones tmax_5
-2026-12-06 08:14:30 | [OK] SENAMHI estaciones tmax_6
-2026-12-06 08:14:31 | [OK] SENAMHI estaciones tmax_7
-2026-12-06 08:14:33 | [OK] SENAMHI estaciones tmax_8
-2026-12-06 08:14:34 | [OK] SENAMHI estaciones tmax_9
-2026-12-06 08:14:35 | [OK] SENAMHI estaciones tmax_10
-2026-12-06 08:14:36 | [OK] SENAMHI estaciones tmax_11
-2026-12-06 08:14:37 | [OK] SENAMHI estaciones tmax_12
-2026-12-06 08:14:38 | [OK] SENAMHI estaciones tmax_13
-2026-12-06 08:14:39 | [OK] SENAMHI estaciones tmax_14
-2026-12-06 08:14:39 | [OK] SENAMHI estaciones tmax_15
-2026-12-06 08:14:40 | [OK] SENAMHI estaciones tmin_1
-2026-12-06 08:14:41 | [OK] SENAMHI estaciones tmin_2
-2026-12-06 08:14:42 | [OK] SENAMHI estaciones tmin_3
-2026-12-06 08:14:43 | [OK] SENAMHI estaciones tmin_4
-2026-12-06 08:14:45 | [OK] SENAMHI estaciones tmin_5
-2026-12-06 08:14:45 | [OK] SENAMHI estaciones tmin_6
-2026-12-06 08:14:46 | [OK] SENAMHI estaciones tmin_7
-2026-12-06 08:14:47 | [OK] SENAMHI estaciones tmin_8
-2026-12-06 08:14:48 | [OK] SENAMHI estaciones tmin_9
-2026-12-06 08:14:48 | [OK] SENAMHI estaciones tmin_10
-2026-12-06 08:14:49 | [OK] SENAMHI estaciones tmin_11
-2026-12-06 08:14:51 | [OK] SENAMHI estaciones tmin_12
-2026-12-06 08:14:52 | [OK] SENAMHI estaciones tmin_13
-2026-12-06 08:14:52 | [OK] SENAMHI estaciones tmin_14
-2026-12-06 08:14:53 | [OK] SENAMHI estaciones tmin_15
-2026-12-06 08:14:54 | [OK] SENAMHI estaciones prec_1
-2026-12-06 08:14:55 | [OK] SENAMHI g_aviso:view_aviso
-2026-12-06 08:14:56 | [OK] SENAMHI g_prono_pp_24h:view_aviso24h
-2026-12-06 08:15:00 | [OK] SENAMHI g_acti_quebrada:view_av_activ_qdra
-2026-12-06 08:15:12 | [OK] SENAMHI spc:prono_mensual_poligono_tmax1
-2026-12-06 08:15:23 | [OK] SENAMHI spc:prono_mensual_poligono_tmin1
-2026-12-06 08:15:36 | [OK] SENAMHI spc:prono_mensual_poligono_pp1
-2026-12-06 08:15:48 | [OK] SENAMHI spc:prono_verano_poligono
-2026-12-06 08:15:49 | [OK] Ubigeos INEI
-2026-12-06 08:16:11 | [OK] INDECI emergencias por lluvias
-2026-12-06 08:16:11 |      INDECI: 27 reportes por lluvias en las últimas 48 h
-2026-12-06 08:16:19 | [OK] CENEPRED/SIGRID escenarios
-2026-12-06 08:16:19 |      SIGRID: 1 escenario(s) vigente(s)
-2026-12-06 08:16:28 |      Noticias: 367 leídas en 18 búsquedas
-2026-12-06 08:16:28 | [OK] Noticias de la zona (Google News, Bing News)
-2026-12-06 08:16:42 | [OK] Avisos SENAMHI vía INDECI (boletines)
-2026-12-06 08:16:42 |      Avisos vía INDECI: N° 504 , N° 503 , N° 502 ANCASH/AREQUIPA/CALLAO/ICA/LA LIBERTAD/LIMA/MOQUEGUA/TACNA, N° 501 ANCASH/APURIMAC/AREQUIPA/AYACUCHO/CAJAMARCA/CUSCO/HUANCAVELICA/HUANUCO/ICA/JUNIN/LA LIBERTAD/LAMBAYEQUE/LIMA/PASCO/PIURA/PUNO/TUMBES
-2026-12-06 08:16:44 | [OK] SENAMHI umbrales de lluvia
-2026-12-06 08:17:08 | [OK] SENAMHI pronóstico Tmin 10 días
-2026-12-06 08:17:08 |      Pronóstico: se reutiliza el de la franja 2026-12-06 08:00 (calculado 06/12 08:03)
-2026-12-06 08:17:08 | [OK] Pronóstico de lluvia y garúa (ECMWF, NOAA GFS)
-2026-12-06 08:17:08 | [OK] Alertas manuales
-2026-12-06 08:17:20 | HTML: docs/index.html
-2026-12-06 08:17:20 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
-2026-12-06 08:17:20 | Instalaciones: 41 | Nivel 1: 27 | Nivel 2: 10 | Nivel 3: 4 | Nivel 4: 0 | fuentes con error: 0
 2026-12-06 08:29:32 | === Inicio monitor FEN ===
 2026-12-06 08:29:57 |      ENFEN: sin respuesta (403 Client Error: Forbidden for url: https://enfen.imarpe.go); se usa el último comunicado leído
 2026-12-06 08:29:57 | [OK] ENFEN
@@ -17348,3 +17290,102 @@ requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='portal.indeci.gob.
 2026-12-09 08:10:28 | HTML: docs/index.html
 2026-12-09 08:10:28 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
 2026-12-09 08:10:28 | Instalaciones: 41 | Nivel 1: 9 | Nivel 2: 26 | Nivel 3: 6 | Nivel 4: 0 | fuentes con error: 0
+2026-12-09 08:20:54 | === Inicio monitor FEN ===
+2026-12-09 08:20:57 | [OK] ENFEN
+2026-12-09 08:20:58 | [OK] NOAA Niño 1+2
+2026-12-09 08:20:59 | [OK] SENAMHI estaciones tmax_1
+2026-12-09 08:21:00 | [OK] SENAMHI estaciones tmax_2
+2026-12-09 08:21:02 | [OK] SENAMHI estaciones tmax_3
+2026-12-09 08:21:03 | [OK] SENAMHI estaciones tmax_4
+2026-12-09 08:21:04 | [OK] SENAMHI estaciones tmax_5
+2026-12-09 08:21:06 | [OK] SENAMHI estaciones tmax_6
+2026-12-09 08:21:07 | [OK] SENAMHI estaciones tmax_7
+2026-12-09 08:21:08 | [OK] SENAMHI estaciones tmax_8
+2026-12-09 08:21:09 | [OK] SENAMHI estaciones tmax_9
+2026-12-09 08:21:10 | [OK] SENAMHI estaciones tmax_10
+2026-12-09 08:21:11 | [OK] SENAMHI estaciones tmax_11
+2026-12-09 08:21:12 | [OK] SENAMHI estaciones tmax_12
+2026-12-09 08:21:13 | [OK] SENAMHI estaciones tmax_13
+2026-12-09 08:21:14 | [OK] SENAMHI estaciones tmax_14
+2026-12-09 08:21:14 | [OK] SENAMHI estaciones tmax_15
+2026-12-09 08:21:16 | [OK] SENAMHI estaciones tmin_1
+2026-12-09 08:21:17 | [OK] SENAMHI estaciones tmin_2
+2026-12-09 08:21:18 | [OK] SENAMHI estaciones tmin_3
+2026-12-09 08:21:19 | [OK] SENAMHI estaciones tmin_4
+2026-12-09 08:21:19 | [OK] SENAMHI estaciones tmin_5
+2026-12-09 08:21:20 | [OK] SENAMHI estaciones tmin_6
+2026-12-09 08:21:21 | [OK] SENAMHI estaciones tmin_7
+2026-12-09 08:21:22 | [OK] SENAMHI estaciones tmin_8
+2026-12-09 08:21:23 | [OK] SENAMHI estaciones tmin_9
+2026-12-09 08:21:24 | [OK] SENAMHI estaciones tmin_10
+2026-12-09 08:21:25 | [OK] SENAMHI estaciones tmin_11
+2026-12-09 08:21:26 | [OK] SENAMHI estaciones tmin_12
+2026-12-09 08:21:27 | [OK] SENAMHI estaciones tmin_13
+2026-12-09 08:21:28 | [OK] SENAMHI estaciones tmin_14
+2026-12-09 08:21:29 | [OK] SENAMHI estaciones tmin_15
+2026-12-09 08:21:30 | [OK] SENAMHI estaciones prec_1
+2026-12-09 08:21:31 | [OK] SENAMHI g_aviso:view_aviso
+2026-12-09 08:21:32 | [OK] SENAMHI g_prono_pp_24h:view_aviso24h
+2026-12-09 08:21:36 | [OK] SENAMHI g_acti_quebrada:view_av_activ_qdra
+2026-12-09 08:21:47 | [OK] SENAMHI spc:prono_mensual_poligono_tmax1
+2026-12-09 08:21:59 | [OK] SENAMHI spc:prono_mensual_poligono_tmin1
+2026-12-09 08:22:13 | [OK] SENAMHI spc:prono_mensual_poligono_pp1
+2026-12-09 08:22:24 | [OK] SENAMHI spc:prono_verano_poligono
+2026-12-09 08:22:25 | [OK] Ubigeos INEI
+2026-12-09 08:22:36 |      ! portal.indeci.gob.pe no responde (ConnectTimeout); se omiten sus demás consultas
+2026-12-09 08:22:36 | [X]  INDECI emergencias por lluvias: HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/feed/?paged=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7ff745487e60>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)'))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7ff745487e60>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/feed/?paged=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7ff745487e60>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/monitor-fen/monitor-fen/monitor_fen.py", line 348, in seguro
+    res = funcion()
+          ^^^^^^^^^
+  File "/home/runner/work/monitor-fen/monitor-fen/monitor_fen.py", line 711, in fuente_indeci
+    r = http_get(INDECI_FEED.format(pagina=pagina), headers=HEADERS_WEB, timeout=TIMEOUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/feed/?paged=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7ff745487e60>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)'))
+
+2026-12-09 08:22:36 |      INDECI: 0 reportes por lluvias en las últimas 48 h
+2026-12-09 08:22:45 | [OK] CENEPRED/SIGRID escenarios
+2026-12-09 08:22:45 |      SIGRID: 2 escenario(s) vigente(s)
+2026-12-09 08:22:55 |      Noticias: 282 leídas en 18 búsquedas
+2026-12-09 08:22:55 | [OK] Noticias de la zona (Google News, Bing News)
+2026-12-09 08:22:55 | [OK] Avisos SENAMHI vía INDECI (boletines)
+2026-12-09 08:22:55 |      Avisos vía INDECI: ninguno
+2026-12-09 08:22:57 | [OK] SENAMHI umbrales de lluvia
+2026-12-09 08:23:24 | [OK] SENAMHI pronóstico Tmin 10 días
+2026-12-09 08:23:24 |      Pronóstico: se reutiliza el de la franja 2026-12-09 08:00 (calculado 09/12 08:08)
+2026-12-09 08:23:24 | [OK] Pronóstico de lluvia y garúa (ECMWF, NOAA GFS)
+2026-12-09 08:23:24 | [OK] Alertas manuales
+2026-12-09 08:23:32 | HTML: docs/index.html
+2026-12-09 08:23:32 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
+2026-12-09 08:23:32 | Instalaciones: 41 | Nivel 1: 9 | Nivel 2: 26 | Nivel 3: 6 | Nivel 4: 0 | fuentes con error: 1
