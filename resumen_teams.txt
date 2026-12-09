@@ -17,25 +17,25 @@ Instalaciones sobre Nivel 1 (33):
 • CD Villa El Salvador (Zona Lima Metropolitana, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Santa Anita (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 5 km de la tienda (San Juan De Lurigancho).
-• FLB Puruchuco (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 9 km de la tienda (San Juan De Lurigancho).
-• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 7 km de la tienda (San Juan De Lurigancho).
-• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 6 km de la tienda (San Juan De Lurigancho).
-• FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 3 km de la tienda (San Juan De Lurigancho).
+• FLB Santa Anita (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 5 km de la tienda (San Juan De Lurigancho).
+• FLB Puruchuco (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 9 km de la tienda (San Juan De Lurigancho).
+• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 7 km de la tienda (San Juan De Lurigancho).
+• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 6 km de la tienda (San Juan De Lurigancho).
+• FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 3 km de la tienda (San Juan De Lurigancho).
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Mall del Sur (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Atocongo (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Centro Civico (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 3 km de la tienda (San Juan De Lurigancho).
-• FLB Expo Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 3 km de la tienda (San Juan De Lurigancho).
+• FLB Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 3 km de la tienda (San Juan De Lurigancho).
+• FLB Expo Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 3 km de la tienda (San Juan De Lurigancho).
 • FLB Angamos (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Miraflores (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Salaverry (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Jockey Plaza (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 7 km de la tienda (San Juan De Lurigancho).
+• FLB Jockey Plaza (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 7 km de la tienda (San Juan De Lurigancho).
 • FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 09/12 22:42 (último reporte: 08/12 22:42): Reporte de emergencia de INDECI por deslizamiento a 10 km de la tienda (San Juan De Lurigancho).
+• FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 10 km de la tienda (San Juan De Lurigancho).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (8): Nivel 1 Alerta Verde – monitoreo preventivo.
