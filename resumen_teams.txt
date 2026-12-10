@@ -34,18 +34,4 @@ Resto de instalaciones (16): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Trujillo CC: 29.5° (-3.2°)
-• FLB Exp Huaraz: 17.5° (-5.6°)
 • FLB Huanuco Op: 28.9° (+4.2°)
-• CD Lurín: 24.6° (-6.3°)
-• CD Villa El Salvador: 24.6° (-6.3°)
-• FLB Santa Anita: 24.6° (-6.3°)
-• FLB Puruchuco: 24.6° (-6.3°)
-• FLB Mall del Sur: 24.6° (-6.3°)
-• FLB Atocongo: 24.6° (-6.3°)
-• FLB Angamos: 26.0° (-4.4°)
-• FLB Miraflores: 26.0° (-4.4°)
-• FLB Salaverry: 26.0° (-4.4°)
-• FLB Jockey Plaza: 24.6° (-6.3°)
-• FLB San Isidro: 26.0° (-4.4°)
-• Oficinas SF San Isidro: 26.0° (-4.4°)
-• FLB MOLINA: 24.6° (-6.3°)
