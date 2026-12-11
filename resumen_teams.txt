@@ -36,23 +36,3 @@ Instalaciones sobre Nivel 1 (30):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 12/12 08:14 (último reporte: 11/12 08:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (11): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 29.0° (-4.0°)
-• FLB Canete MP: 25.9° (-4.0°)
-• FLB Ica Mall: 28.7° (-5.5°)
-• FLB Arequipa (Cayma): 23.0° (-4.4°)
-• FLB Porongoche: 23.0° (-4.4°)
-• CD Lurín: 31.9° (+7.3°)
-• CD Villa El Salvador: 31.9° (+7.3°)
-• FLB Santa Anita: 31.9° (+7.3°)
-• FLB Puruchuco: 31.9° (+7.3°)
-• FLB Mall del Sur: 31.9° (+7.3°)
-• FLB Atocongo: 31.9° (+7.3°)
-• FLB Angamos: 31.9° (+5.9°)
-• FLB Miraflores: 31.9° (+5.9°)
-• FLB Salaverry: 30.0° (+4.0°)
-• FLB Jockey Plaza: 31.9° (+7.3°)
-• FLB San Isidro: 31.9° (+5.9°)
-• Oficinas SF San Isidro: 31.9° (+5.9°)
-• FLB MOLINA: 31.9° (+7.3°)
