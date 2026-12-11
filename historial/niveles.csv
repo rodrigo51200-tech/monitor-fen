@@ -225472,32 +225472,32 @@
 2026-12-10 21:42,P002102701,FLB Arequipa (Cayma),1,1,Temporada de lluvias: monitoreo preventivo.
 2026-12-10 21:42,P002101001,FLB Porongoche,1,1,Temporada de lluvias: monitoreo preventivo.
 2026-12-10 21:42,P002103201,FLB Cusco,2,2,Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-2026-12-10 21:42,P002102901,FLB Merced,3,3,Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
+2026-12-10 21:42,P002102901,FLB Merced,2,2,Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
 2026-12-10 21:42,P004101702,FLB Iquitos,1,2,Temporada de lluvias: monitoreo preventivo.
 2026-12-10 21:42,P004101301,FLB Pucallpa,1,1,Temporada de lluvias: monitoreo preventivo.
 2026-12-10 21:42,P004101601,FLB Huanuco Op,2,2,Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 2026-12-10 21:42,P004103901,FLB Tarapoto,1,1,Temporada de lluvias: monitoreo preventivo.
 2026-12-10 21:42,CD-LURIN,CD Lurín,1,2,Temporada de lluvias: monitoreo preventivo.
-2026-12-10 21:42,CD-VES,CD Villa El Salvador,2,2,Lluvia por encima del umbral de riesgo en una estación a 18 km (SENAMHI).
-2026-12-10 21:42,P002100501,FLB Santa Anita,3,3,Lluvia por encima del umbral de riesgo en una estación a 8 km (SENAMHI).
-2026-12-10 21:42,P002103001,FLB Puruchuco,3,3,Lluvia por encima del umbral de riesgo en una estación a 13 km (SENAMHI).
-2026-12-10 21:42,P002100401,FLB Mega Plaza,3,3,Lluvia por encima del umbral de riesgo en una estación a 9 km (SENAMHI).
-2026-12-10 21:42,P002101101,FLB Lima Norte (Plaza Norte),3,3,Lluvia por encima del umbral de riesgo en una estación a 7 km (SENAMHI).
-2026-12-10 21:42,P002102401,FLB Bellavista,3,3,Lluvia por encima del umbral de riesgo en una estación a 6 km (SENAMHI).
-2026-12-10 21:42,P002102801,FLB San Miguel,3,3,Lluvia por encima del umbral de riesgo en una estación a 4 km (SENAMHI).
-2026-12-10 21:42,P002101901,FLB Mall del Sur,3,3,Lluvia por encima del umbral de riesgo en una estación a 11 km (SENAMHI).
-2026-12-10 21:42,P002102501,FLB Atocongo,3,3,Lluvia por encima del umbral de riesgo en una estación a 11 km (SENAMHI).
-2026-12-10 21:42,P002103101,FLB Comas,2,2,Lluvia por encima del umbral de riesgo en una estación a 15 km (SENAMHI).
-2026-12-10 21:42,P002101801,FLB Centro Civico,3,3,Lluvia por encima del umbral de riesgo en una estación a 2 km (SENAMHI).
-2026-12-10 21:42,P002102001,FLB Lima Centro,3,3,Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
-2026-12-10 21:42,EXPO-LIMA-CENTRO,FLB Expo Lima Centro,3,3,Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
-2026-12-10 21:42,P002102601,FLB Angamos,3,3,Lluvia por encima del umbral de riesgo en una estación a 6 km (SENAMHI).
-2026-12-10 21:42,P002100301,FLB Miraflores,3,3,Lluvia por encima del umbral de riesgo en una estación a 6 km (SENAMHI).
-2026-12-10 21:42,P002101501,FLB Salaverry,3,3,Lluvia por encima del umbral de riesgo en una estación a 2 km (SENAMHI).
-2026-12-10 21:42,P002100201,FLB Jockey Plaza,3,3,Lluvia por encima del umbral de riesgo en una estación a 7 km (SENAMHI).
-2026-12-10 21:42,P002100101,FLB San Isidro,3,3,Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
-2026-12-10 21:42,CORP-SAN-ISIDRO,Oficinas SF San Isidro,3,3,Lluvia por encima del umbral de riesgo en una estación a 3 km (SENAMHI).
-2026-12-10 21:42,P002103801,FLB MOLINA,3,3,Lluvia por encima del umbral de riesgo en una estación a 12 km (SENAMHI).
+2026-12-10 21:42,CD-VES,CD Villa El Salvador,1,1,"Corregido: estación con lluvia sobre umbral a 18 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002100501,FLB Santa Anita,1,1,"Corregido: estación con lluvia sobre umbral a 8 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002103001,FLB Puruchuco,1,1,"Corregido: estación con lluvia sobre umbral a 13 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002100401,FLB Mega Plaza,1,1,"Corregido: estación con lluvia sobre umbral a 9 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002101101,FLB Lima Norte (Plaza Norte),1,1,"Corregido: estación con lluvia sobre umbral a 7 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002102401,FLB Bellavista,1,1,"Corregido: estación con lluvia sobre umbral a 6 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002102801,FLB San Miguel,2,2,Lluvia acumulada por encima del umbral en una estación a 4 km (SENAMHI).
+2026-12-10 21:42,P002101901,FLB Mall del Sur,1,1,"Corregido: estación con lluvia sobre umbral a 11 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002102501,FLB Atocongo,1,1,"Corregido: estación con lluvia sobre umbral a 11 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002103101,FLB Comas,1,1,"Corregido: estación con lluvia sobre umbral a 15 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002101801,FLB Centro Civico,2,2,Lluvia acumulada por encima del umbral en una estación a 2 km (SENAMHI).
+2026-12-10 21:42,P002102001,FLB Lima Centro,2,2,Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+2026-12-10 21:42,EXPO-LIMA-CENTRO,FLB Expo Lima Centro,2,2,Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+2026-12-10 21:42,P002102601,FLB Angamos,1,1,"Corregido: estación con lluvia sobre umbral a 6 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002100301,FLB Miraflores,1,1,"Corregido: estación con lluvia sobre umbral a 6 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002101501,FLB Salaverry,2,2,Lluvia acumulada por encima del umbral en una estación a 2 km (SENAMHI).
+2026-12-10 21:42,P002100201,FLB Jockey Plaza,1,1,"Corregido: estación con lluvia sobre umbral a 7 km, fuera del radio de 5 km en Lima."
+2026-12-10 21:42,P002100101,FLB San Isidro,2,2,Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+2026-12-10 21:42,CORP-SAN-ISIDRO,Oficinas SF San Isidro,2,2,Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+2026-12-10 21:42,P002103801,FLB MOLINA,1,1,"Corregido: estación con lluvia sobre umbral a 12 km, fuera del radio de 5 km en Lima."
 2026-12-10 21:42,P002304029,FLB Exp Tacna,2,2,Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 2026-12-10 21:57,P002102201,FLB Piura Centro,3,3,"3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h)."
 2026-12-10 21:57,P002102301,FLB Piura Mall Open,3,3,"3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h)."

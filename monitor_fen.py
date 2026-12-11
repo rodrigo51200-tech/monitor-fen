@@ -58,8 +58,8 @@ HORAS_INDECI_ROJA = 24         # un reporte en el distrito de la tienda cuenta c
 # Distancias (km) desde la tienda para que un evento cercano suba el nivel
 DIST_QUEBRADA_KM = 5           # zona de activacion de quebrada (SENAMHI)              -> Amarilla
 DIST_INDECI_KM = 10            # centro del distrito con evento INDECI por lluvias     -> Amarilla
-DIST_UMBRAL_ROJA_KM = 15       # estacion SENAMHI con lluvia sobre su umbral            -> Roja
-DIST_UMBRAL_AMARILLA_KM = 30   #   (entre 15 y 30 km)                                   -> Amarilla
+DIST_UMBRAL_KM = 30            # estacion SENAMHI con lluvia sobre su umbral -> Amarilla (nunca Roja por si sola)
+DIST_UMBRAL_LIMA_KM = 5        #   en Lima Metropolitana la estacion debe estar a <= 5 km de la tienda
 PERSISTENCIA_HORAS = 24        # un nivel alcanzado se mantiene al menos estas horas
 ARCH_UBIGEO = CARPETA / "ubigeo_distritos.csv"   # ubigeos INEI (+ ubicacion aproximada) para ubicar reportes INDECI
 MAX_PAGINAS_INDECI = 40        # tope de paginas del RSS (~14 reportes c/u)
@@ -1079,7 +1079,7 @@ def nivel_del_plan(avisos):
     - Nivel 2 Amarilla: aviso SENAMHI amarillo/naranja sobre la tienda, quebradas a <= DIST_QUEBRADA_KM,
       evento INDECI por lluvias a <= DIST_INDECI_KM, umbral superado entre 15 y 30 km,
       (el riesgo Alto/Muy alto de CENEPRED solo se muestra como contexto: es estructural y no sube el nivel).
-    - Nivel 3 Roja: aviso SENAMHI rojo, umbral superado a <= DIST_UMBRAL_ROJA_KM,
+    - Nivel 3 Roja: aviso SENAMHI rojo,
       o emergencia / peligro inminente INDECI por lluvias en el mismo distrito (ultimas 24 h)."""
     nivel, motivo = 1, "Temporada de lluvias: monitoreo preventivo."
     for a in sorted(avisos, key=lambda a: -a.get("plan", 1)):
@@ -1287,13 +1287,17 @@ def procesar(tiendas, datos):
             uu = u[u["superado"] & u["lat"].notna()].copy()
             if not uu.empty:
                 uu["dist"] = uu.apply(lambda x: haversine_km(t.lat, t.lon, float(x["lat"]), float(x["lon"])), axis=1)
-                uu = uu[uu["dist"] <= DIST_UMBRAL_AMARILLA_KM].sort_values("dist")
+                radio = DIST_UMBRAL_LIMA_KM if t.zona == "Lima Metropolitana" else DIST_UMBRAL_KM
+                uu = uu[uu["dist"] <= radio].sort_values("dist")
             if not uu.empty:
                 dmin = float(uu["dist"].iloc[0])
-                roja = dmin <= DIST_UMBRAL_ROJA_KM
-                av.append({"origen": f"Lluvia sobre el umbral a {dmin:.0f} km", "nivel": 4 if roja else 3,
-                           "fuente": "SENAMHI", "plan": 3 if roja else 2,
-                           "motivo": f"lluvia por encima del umbral de riesgo en una estación a {dmin:.0f} km (SENAMHI)",
+                # La lluvia sobre umbral, sola, es Amarilla. La Roja necesita confirmacion propia
+                # (INDECI en el distrito, noticias graves o aviso rojo), que ya sube el nivel por su cuenta.
+                hoy = bool((uu["pp"] >= uu["umbral"]).iloc[0])
+                que = "lluvia del día por encima del umbral" if hoy else "lluvia acumulada de varios días por encima del umbral"
+                av.append({"origen": f"Lluvia sobre el umbral a {dmin:.0f} km", "nivel": 3,
+                           "fuente": "SENAMHI", "plan": 2,
+                           "motivo": f"{que} en una estación a {dmin:.1f} km (SENAMHI)",
                            "titulo": ", ".join(f"{n} ({d:.0f} km)" for n, d in zip(uu["nombre"].astype(str).head(4), uu["dist"].head(4))),
                            "fecha": str(uu["fecha"].iloc[0]), "detalle": ""})
         # INDECI: emergencias por lluvias (mismo distrito -> Roja; mismo departamento -> Amarilla)
@@ -2099,11 +2103,11 @@ def generar_html(filas, enfen, noaa, errores, escenarios=(), extra=None):
         2: ["Aviso SENAMHI amarillo o naranja de lluvias sobre la tienda.",
             f"Quebrada en posible activación a {DIST_QUEBRADA_KM} km o menos.",
             f"Emergencia o peligro inminente INDECI por lluvias a {DIST_INDECI_KM} km o menos (48 h).",
-            f"Lluvia sobre el umbral en una estación a {DIST_UMBRAL_ROJA_KM}–{DIST_UMBRAL_AMARILLA_KM} km.",
+            f"Lluvia sobre el umbral en una estación a {DIST_UMBRAL_KM} km o menos ({DIST_UMBRAL_LIMA_KM} km en Lima); "
+            f"por sí sola nunca sube a Roja.",
             f"Al menos 1 medio confiable informa inundación, aniego, huaico o lluvias intensas en la zona de la tienda "
             f"(últimas {noticias.HORAS_NOTICIAS} h)."],
         3: ["Aviso SENAMHI rojo sobre la tienda.",
-            f"Lluvia sobre el umbral de riesgo en una estación a {DIST_UMBRAL_ROJA_KM} km o menos.",
             f"Emergencia o peligro inminente INDECI por lluvias en el mismo distrito ({HORAS_INDECI_ROJA} h).",
             f"{noticias.MIN_MEDIOS_ROJA} o más medios confiables informan el evento en la zona de la tienda y es grave "
             f"(viviendas inundadas, damnificados, desborde, huaico) o citan una fuente oficial (COEN, INDECI, SENAMHI…)."],
