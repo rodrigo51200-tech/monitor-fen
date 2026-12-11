@@ -32,3 +32,18 @@ Instalaciones sobre Nivel 1 (26):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 12/12 10:59 (último reporte: 11/12 10:59): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (15): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• CD Lurín: 32.6° (+8.0°)
+• CD Villa El Salvador: 32.6° (+8.0°)
+• FLB Santa Anita: 32.6° (+8.0°)
+• FLB Puruchuco: 32.6° (+8.0°)
+• FLB Mall del Sur: 32.6° (+8.0°)
+• FLB Atocongo: 32.6° (+8.0°)
+• FLB Angamos: 31.2° (+5.2°)
+• FLB Miraflores: 31.2° (+5.2°)
+• FLB Salaverry: 31.2° (+5.2°)
+• FLB Jockey Plaza: 32.6° (+8.0°)
+• FLB San Isidro: 31.2° (+5.2°)
+• Oficinas SF San Isidro: 31.2° (+5.2°)
+• FLB MOLINA: 32.6° (+8.0°)
