@@ -1,102 +1,3 @@
-2026-12-08 15:27:28 | === Inicio monitor FEN ===
-2026-12-08 15:27:33 | [OK] ENFEN
-2026-12-08 15:27:33 | [OK] NOAA Niño 1+2
-2026-12-08 15:27:35 | [OK] SENAMHI estaciones tmax_1
-2026-12-08 15:27:36 | [OK] SENAMHI estaciones tmax_2
-2026-12-08 15:27:38 | [OK] SENAMHI estaciones tmax_3
-2026-12-08 15:27:39 | [OK] SENAMHI estaciones tmax_4
-2026-12-08 15:27:41 | [OK] SENAMHI estaciones tmax_5
-2026-12-08 15:27:42 | [OK] SENAMHI estaciones tmax_6
-2026-12-08 15:27:43 | [OK] SENAMHI estaciones tmax_7
-2026-12-08 15:27:44 | [OK] SENAMHI estaciones tmax_8
-2026-12-08 15:27:45 | [OK] SENAMHI estaciones tmax_9
-2026-12-08 15:27:46 | [OK] SENAMHI estaciones tmax_10
-2026-12-08 15:27:47 | [OK] SENAMHI estaciones tmax_11
-2026-12-08 15:27:48 | [OK] SENAMHI estaciones tmax_12
-2026-12-08 15:27:49 | [OK] SENAMHI estaciones tmax_13
-2026-12-08 15:27:50 | [OK] SENAMHI estaciones tmax_14
-2026-12-08 15:27:51 | [OK] SENAMHI estaciones tmax_15
-2026-12-08 15:27:52 | [OK] SENAMHI estaciones tmin_1
-2026-12-08 15:27:53 | [OK] SENAMHI estaciones tmin_2
-2026-12-08 15:27:54 | [OK] SENAMHI estaciones tmin_3
-2026-12-08 15:27:55 | [OK] SENAMHI estaciones tmin_4
-2026-12-08 15:27:56 | [OK] SENAMHI estaciones tmin_5
-2026-12-08 15:27:57 | [OK] SENAMHI estaciones tmin_6
-2026-12-08 15:27:58 | [OK] SENAMHI estaciones tmin_7
-2026-12-08 15:27:59 | [OK] SENAMHI estaciones tmin_8
-2026-12-08 15:28:00 | [OK] SENAMHI estaciones tmin_9
-2026-12-08 15:28:01 | [OK] SENAMHI estaciones tmin_10
-2026-12-08 15:28:02 | [OK] SENAMHI estaciones tmin_11
-2026-12-08 15:28:03 | [OK] SENAMHI estaciones tmin_12
-2026-12-08 15:28:03 | [OK] SENAMHI estaciones tmin_13
-2026-12-08 15:28:05 | [OK] SENAMHI estaciones tmin_14
-2026-12-08 15:28:06 | [OK] SENAMHI estaciones tmin_15
-2026-12-08 15:28:06 | [OK] SENAMHI estaciones prec_1
-2026-12-08 15:28:07 | [OK] SENAMHI g_aviso:view_aviso
-2026-12-08 15:28:09 | [OK] SENAMHI g_prono_pp_24h:view_aviso24h
-2026-12-08 15:28:13 | [OK] SENAMHI g_acti_quebrada:view_av_activ_qdra
-2026-12-08 15:28:32 | [OK] SENAMHI spc:prono_mensual_poligono_tmax1
-2026-12-08 15:28:44 | [OK] SENAMHI spc:prono_mensual_poligono_tmin1
-2026-12-08 15:28:58 | [OK] SENAMHI spc:prono_mensual_poligono_pp1
-2026-12-08 15:29:10 | [OK] SENAMHI spc:prono_verano_poligono
-2026-12-08 15:29:11 | [OK] Ubigeos INEI
-2026-12-08 15:29:21 |      ! portal.indeci.gob.pe no responde (ConnectTimeout); se omiten sus demás consultas
-2026-12-08 15:29:21 | [X]  INDECI emergencias por lluvias: HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/feed/?paged=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7f9c18d35790>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)'))
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
-    sock = connection.create_connection(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
-    raise err
-TimeoutError: timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7f9c18d35790>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)')
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/feed/?paged=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7f9c18d35790>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)'))
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/monitor-fen/monitor-fen/monitor_fen.py", line 348, in seguro
-    res = funcion()
-          ^^^^^^^^^
-  File "/home/runner/work/monitor-fen/monitor-fen/monitor_fen.py", line 711, in fuente_indeci
-    r = http_get(INDECI_FEED.format(pagina=pagina), headers=HEADERS_WEB, timeout=TIMEOUT)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='portal.indeci.gob.pe', port=443): Max retries exceeded with url: /emergencias/feed/?paged=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.indeci.gob.pe', port=443) at 0x7f9c18d35790>, 'Connection to portal.indeci.gob.pe timed out. (connect timeout=10)'))
-
-2026-12-08 15:29:21 |      INDECI: 0 reportes por lluvias en las últimas 48 h
-2026-12-08 15:29:40 | [OK] CENEPRED/SIGRID escenarios
-2026-12-08 15:29:40 |      SIGRID: 3 escenario(s) vigente(s)
-2026-12-08 15:29:49 |      Noticias: 327 leídas en 18 búsquedas
-2026-12-08 15:29:49 | [OK] Noticias de la zona (Google News, Bing News)
-2026-12-08 15:29:49 | [OK] Avisos SENAMHI vía INDECI (boletines)
-2026-12-08 15:29:49 |      Avisos vía INDECI: ninguno
-2026-12-08 15:29:51 | [OK] SENAMHI umbrales de lluvia
-2026-12-08 15:30:27 | [OK] SENAMHI pronóstico Tmin 10 días
-2026-12-08 15:30:27 |      Pronóstico: se reutiliza el de la franja 2026-12-08 12:00 (calculado 08/12 12:15)
-2026-12-08 15:30:27 | [OK] Pronóstico de lluvia y garúa (ECMWF, NOAA GFS)
-2026-12-08 15:30:27 | [OK] Alertas manuales
-2026-12-08 15:30:41 | HTML: docs/index.html
-2026-12-08 15:30:41 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
-2026-12-08 15:30:41 | Instalaciones: 41 | Nivel 1: 8 | Nivel 2: 27 | Nivel 3: 6 | Nivel 4: 0 | fuentes con error: 1
 2026-12-08 15:42:22 | === Inicio monitor FEN ===
 2026-12-08 15:42:27 | [OK] ENFEN
 2026-12-08 15:42:27 | [OK] NOAA Niño 1+2
@@ -16931,3 +16832,69 @@ requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='idesep.senamhi.gob
 2026-12-11 15:15:58 | HTML: docs/index.html
 2026-12-11 15:15:58 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
 2026-12-11 15:15:58 | Instalaciones: 41 | Nivel 1: 10 | Nivel 2: 28 | Nivel 3: 3 | Nivel 4: 0 | fuentes con error: 1
+2026-12-11 15:29:35 | === Inicio monitor FEN ===
+2026-12-11 15:29:38 | [OK] ENFEN
+2026-12-11 15:29:39 | [OK] NOAA Niño 1+2
+2026-12-11 15:29:49 |      ! idesep.senamhi.gob.pe no responde (ConnectTimeout); se omiten sus demás consultas
+2026-12-11 15:29:49 | [X]  SENAMHI estaciones tmax_1: HTTPSConnectionPool(host='idesep.senamhi.gob.pe', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName=monitoreo_meteorologico%3Atmax_1_all_points&outputFormat=application%2Fjson (Caused by ConnectTimeoutError(<HTTPSConnection(host='idesep.senamhi.gob.pe', port=443) at 0x7f2e75347bf0>, 'Connection to idesep.senamhi.gob.pe timed out. (connect timeout=10)'))
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='idesep.senamhi.gob.pe', port=443) at 0x7f2e75347bf0>, 'Connection to idesep.senamhi.gob.pe timed out. (connect timeout=10)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='idesep.senamhi.gob.pe', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName=monitoreo_meteorologico%3Atmax_1_all_points&outputFormat=application%2Fjson (Caused by ConnectTimeoutError(<HTTPSConnection(host='idesep.senamhi.gob.pe', port=443) at 0x7f2e75347bf0>, 'Connection to idesep.senamhi.gob.pe timed out. (connect timeout=10)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/monitor-fen/monitor-fen/monitor_fen.py", line 348, in seguro
+    res = funcion()
+          ^^^^^^^^^
+  File "/home/runner/work/monitor-fen/monitor-fen/monitor_fen.py", line 2516, in <lambda>
+    df, err = seguro(f"SENAMHI estaciones {var}_{n}", lambda v=var, k=n: fuente_estaciones(v, k), pd.DataFrame())
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='idesep.senamhi.gob.pe', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName=monitoreo_meteorologico%3Atmax_1_all_points&outputFormat=application%2Fjson (Caused by ConnectTimeoutError(<HTTPSConnection(host='idesep.senamhi.gob.pe', port=443) at 0x7f2e75347bf0>, 'Connection to idesep.senamhi.gob.pe timed out. (connect timeout=10)'))
+
+2026-12-11 15:29:49 | [OK] Ubigeos INEI
+2026-12-11 15:30:02 | [OK] INDECI emergencias por lluvias
+2026-12-11 15:30:02 |      INDECI: 18 reportes por lluvias en las últimas 48 h
+2026-12-11 15:30:18 | [OK] CENEPRED/SIGRID escenarios
+2026-12-11 15:30:18 |      SIGRID: 3 escenario(s) vigente(s)
+2026-12-11 15:30:27 |      Noticias: 374 leídas en 18 búsquedas
+2026-12-11 15:30:28 | [OK] Noticias de la zona (Google News, Bing News)
+2026-12-11 15:30:37 | [OK] Avisos SENAMHI vía INDECI (boletines)
+2026-12-11 15:30:37 |      Avisos vía INDECI: N° 510 ANCASH/CAJAMARCA/HUANUCO/JUNIN/LA LIBERTAD/LAMBAYEQUE/LIMA/PASCO/PIURA/TUMBES, N° 512 , N° 511 ANCASH/AREQUIPA/LIMA/MOQUEGUA/TACNA, N° 509 
+2026-12-11 15:30:37 |      SENAMHI no accesible: se omiten sus capas y se usan fuentes alternativas
+2026-12-11 15:30:38 | [OK] SENAMHI vía red OMM (OGIMET, partes SYNOP)
+2026-12-11 15:30:38 |      SENAMHI vía OMM: 29 estaciones con parte
+2026-12-11 15:30:39 | [OK] CORPAC aeropuertos (temperatura horaria)
+2026-12-11 15:30:39 |      CORPAC: 20 aeropuertos con reporte
+2026-12-11 15:30:40 | [OK] NASA POWER (respaldo para 2 instalaciones lejos de aeropuertos)
+2026-12-11 15:30:40 |      Pronóstico: se reutiliza el de la franja 2026-12-11 12:00 (calculado 11/12 12:01)
+2026-12-11 15:30:40 | [OK] Pronóstico de lluvia y garúa (ECMWF, NOAA GFS)
+2026-12-11 15:30:40 | [OK] Alertas manuales
+2026-12-11 15:30:41 | HTML: docs/index.html
+2026-12-11 15:30:41 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
+2026-12-11 15:30:41 | Instalaciones: 41 | Nivel 1: 10 | Nivel 2: 28 | Nivel 3: 3 | Nivel 4: 0 | fuentes con error: 1
