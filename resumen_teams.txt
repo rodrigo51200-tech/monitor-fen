@@ -3,28 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 Diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (20):
-▼ FLB Merced: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-▼ FLB Bellavista: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 10:34 (último reporte: 10/12 10:34): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▼ FLB San Miguel: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 4 km (SENAMHI).
-▼ FLB Mall del Sur: Nivel 3 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por deslizamiento a 4 km de la tienda (Villa Maria Del Triunfo).
-▼ FLB Atocongo: Nivel 3 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por deslizamiento a 4 km de la tienda (Villa Maria Del Triunfo).
-▼ FLB Centro Civico: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 2 km (SENAMHI).
-▼ FLB Lima Centro: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-▼ FLB Expo Lima Centro: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-▼ FLB Angamos: Nivel 3 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por deslizamiento a 9 km de la tienda (Villa Maria Del Triunfo).
-▼ FLB Miraflores: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 10:34 (último reporte: 10/12 10:34): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▼ FLB Salaverry: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 2 km (SENAMHI).
-▼ FLB Jockey Plaza: Nivel 3 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por deslizamiento a 9 km de la tienda (Villa Maria Del Triunfo).
-▼ FLB San Isidro: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-▼ Oficinas SF San Isidro: Nivel 3 → Nivel 2 Alerta Amarilla – Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-▼ FLB MOLINA: Nivel 3 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por deslizamiento a 10 km de la tienda (Villa Maria Del Triunfo).
-▼ FLB Santa Anita: Nivel 3 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Puruchuco: Nivel 3 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Mega Plaza: Nivel 3 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Lima Norte (Plaza Norte): Nivel 3 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Comas: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-
 Instalaciones sobre Nivel 1 (30):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
@@ -40,20 +18,20 @@ Instalaciones sobre Nivel 1 (30):
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+• FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 3.0 km (SENAMHI).
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 10:34 (último reporte: 10/12 10:34): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 4 km (SENAMHI).
+• FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 4.4 km (SENAMHI).
 • FLB Mall del Sur (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 4 km de la tienda (Villa Maria Del Triunfo).
 • FLB Atocongo (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 4 km de la tienda (Villa Maria Del Triunfo).
-• FLB Centro Civico (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 2 km (SENAMHI).
-• FLB Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-• FLB Expo Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+• FLB Centro Civico (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 1.6 km (SENAMHI).
+• FLB Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 2.8 km (SENAMHI).
+• FLB Expo Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 2.8 km (SENAMHI).
 • FLB Angamos (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 9 km de la tienda (Villa Maria Del Triunfo).
 • FLB Miraflores (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 10:34 (último reporte: 10/12 10:34): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Salaverry (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 2 km (SENAMHI).
+• FLB Salaverry (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 2.4 km (SENAMHI).
 • FLB Jockey Plaza (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 9 km de la tienda (Villa Maria Del Triunfo).
-• FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
-• Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 11/12 21:42 (último reporte: 10/12 21:42): Lluvia acumulada por encima del umbral en una estación a 3 km (SENAMHI).
+• FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 3.4 km (SENAMHI).
+• Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 3.4 km (SENAMHI).
 • FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por deslizamiento a 10 km de la tienda (Villa Maria Del Triunfo).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
