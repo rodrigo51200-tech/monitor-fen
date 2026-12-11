@@ -38,18 +38,4 @@ Instalaciones sobre Nivel 1 (30):
 Resto de instalaciones (11): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Exp Huaraz: 15.5° (-7.9°)
-• FLB Iquitos: 29.0° (-3.2°)
-• CD Lurín: 31.2° (+6.6°)
-• CD Villa El Salvador: 31.2° (+6.6°)
-• FLB Santa Anita: 31.2° (+6.6°)
-• FLB Puruchuco: 31.2° (+6.6°)
-• FLB Mall del Sur: 31.2° (+6.6°)
-• FLB Atocongo: 31.2° (+6.6°)
-• FLB Angamos: 31.2° (+5.2°)
-• FLB Miraflores: 31.2° (+5.2°)
-• FLB Salaverry: 31.2° (+5.2°)
-• FLB Jockey Plaza: 31.2° (+6.6°)
-• FLB San Isidro: 31.2° (+5.2°)
-• Oficinas SF San Isidro: 31.2° (+5.2°)
-• FLB MOLINA: 31.2° (+6.6°)
+• FLB Iquitos: 29.2° (-3.0°)
