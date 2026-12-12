@@ -1,61 +1,3 @@
-2026-12-08 21:42:42 | === Inicio monitor FEN ===
-2026-12-08 21:42:52 | [OK] ENFEN
-2026-12-08 21:42:53 | [OK] NOAA Niño 1+2
-2026-12-08 21:42:54 | [OK] SENAMHI estaciones tmax_1
-2026-12-08 21:42:55 | [OK] SENAMHI estaciones tmax_2
-2026-12-08 21:42:56 | [OK] SENAMHI estaciones tmax_3
-2026-12-08 21:42:58 | [OK] SENAMHI estaciones tmax_4
-2026-12-08 21:42:58 | [OK] SENAMHI estaciones tmax_5
-2026-12-08 21:43:00 | [OK] SENAMHI estaciones tmax_6
-2026-12-08 21:43:02 | [OK] SENAMHI estaciones tmax_7
-2026-12-08 21:43:03 | [OK] SENAMHI estaciones tmax_8
-2026-12-08 21:43:04 | [OK] SENAMHI estaciones tmax_9
-2026-12-08 21:43:05 | [OK] SENAMHI estaciones tmax_10
-2026-12-08 21:43:06 | [OK] SENAMHI estaciones tmax_11
-2026-12-08 21:43:07 | [OK] SENAMHI estaciones tmax_12
-2026-12-08 21:43:08 | [OK] SENAMHI estaciones tmax_13
-2026-12-08 21:43:09 | [OK] SENAMHI estaciones tmax_14
-2026-12-08 21:43:10 | [OK] SENAMHI estaciones tmax_15
-2026-12-08 21:43:11 | [OK] SENAMHI estaciones tmin_1
-2026-12-08 21:43:12 | [OK] SENAMHI estaciones tmin_2
-2026-12-08 21:43:13 | [OK] SENAMHI estaciones tmin_3
-2026-12-08 21:43:14 | [OK] SENAMHI estaciones tmin_4
-2026-12-08 21:43:15 | [OK] SENAMHI estaciones tmin_5
-2026-12-08 21:43:17 | [OK] SENAMHI estaciones tmin_6
-2026-12-08 21:43:18 | [OK] SENAMHI estaciones tmin_7
-2026-12-08 21:43:19 | [OK] SENAMHI estaciones tmin_8
-2026-12-08 21:43:20 | [OK] SENAMHI estaciones tmin_9
-2026-12-08 21:43:21 | [OK] SENAMHI estaciones tmin_10
-2026-12-08 21:43:22 | [OK] SENAMHI estaciones tmin_11
-2026-12-08 21:43:23 | [OK] SENAMHI estaciones tmin_12
-2026-12-08 21:43:24 | [OK] SENAMHI estaciones tmin_13
-2026-12-08 21:43:25 | [OK] SENAMHI estaciones tmin_14
-2026-12-08 21:43:26 | [OK] SENAMHI estaciones tmin_15
-2026-12-08 21:43:27 | [OK] SENAMHI estaciones prec_1
-2026-12-08 21:43:28 | [OK] SENAMHI g_aviso:view_aviso
-2026-12-08 21:43:30 | [OK] SENAMHI g_prono_pp_24h:view_aviso24h
-2026-12-08 21:43:34 | [OK] SENAMHI g_acti_quebrada:view_av_activ_qdra
-2026-12-08 21:43:46 | [OK] SENAMHI spc:prono_mensual_poligono_tmax1
-2026-12-08 21:44:00 | [OK] SENAMHI spc:prono_mensual_poligono_tmin1
-2026-12-08 21:44:12 | [OK] SENAMHI spc:prono_mensual_poligono_pp1
-2026-12-08 21:44:25 | [OK] SENAMHI spc:prono_verano_poligono
-2026-12-08 21:44:25 | [OK] Ubigeos INEI
-2026-12-08 21:44:39 | [OK] INDECI emergencias por lluvias
-2026-12-08 21:44:39 |      INDECI: 29 reportes por lluvias en las últimas 48 h
-2026-12-08 21:44:57 | [OK] CENEPRED/SIGRID escenarios
-2026-12-08 21:44:57 |      SIGRID: 3 escenario(s) vigente(s)
-2026-12-08 21:45:10 |      Noticias: 289 leídas en 18 búsquedas
-2026-12-08 21:45:10 | [OK] Noticias de la zona (Google News, Bing News)
-2026-12-08 21:45:12 | [OK] Avisos SENAMHI vía INDECI (boletines)
-2026-12-08 21:45:12 |      Avisos vía INDECI: N° 506 ANCASH/AYACUCHO/CAJAMARCA/HUANCAVELICA/HUANUCO/ICA/JUNIN/LA LIBERTAD/LAMBAYEQUE/LIMA/PASCO/PIURA/TUMBES
-2026-12-08 21:45:14 | [OK] SENAMHI umbrales de lluvia
-2026-12-08 21:45:42 | [OK] SENAMHI pronóstico Tmin 10 días
-2026-12-08 21:45:42 |      Pronóstico: se reutiliza el de la franja 2026-12-08 20:00 (calculado 08/12 20:00)
-2026-12-08 21:45:42 | [OK] Pronóstico de lluvia y garúa (ECMWF, NOAA GFS)
-2026-12-08 21:45:42 | [OK] Alertas manuales
-2026-12-08 21:45:56 | HTML: docs/index.html
-2026-12-08 21:45:56 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
-2026-12-08 21:45:56 | Instalaciones: 41 | Nivel 1: 8 | Nivel 2: 26 | Nivel 3: 7 | Nivel 4: 0 | fuentes con error: 0
 2026-12-08 21:57:47 | === Inicio monitor FEN ===
 2026-12-08 21:58:12 |      ENFEN: sin respuesta (403 Client Error: Forbidden for url: https://enfen.imarpe.go); se usa el último comunicado leído
 2026-12-08 21:58:12 | [OK] ENFEN
@@ -17181,3 +17123,62 @@ requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='portal.indeci.gob.
 2026-12-11 21:33:55 | HTML: docs/index.html
 2026-12-11 21:33:55 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
 2026-12-11 21:33:55 | Instalaciones: 41 | Nivel 1: 10 | Nivel 2: 28 | Nivel 3: 3 | Nivel 4: 0 | fuentes con error: 0
+2026-12-11 21:45:25 | === Inicio monitor FEN ===
+2026-12-11 21:45:49 |      ENFEN: sin respuesta (403 Client Error: Forbidden for url: https://enfen.imarpe.go); se usa el último comunicado leído
+2026-12-11 21:45:49 | [OK] ENFEN
+2026-12-11 21:45:50 | [OK] NOAA Niño 1+2
+2026-12-11 21:45:51 | [OK] SENAMHI estaciones tmax_1
+2026-12-11 21:45:51 | [OK] SENAMHI estaciones tmax_2
+2026-12-11 21:45:52 | [OK] SENAMHI estaciones tmax_3
+2026-12-11 21:45:52 | [OK] SENAMHI estaciones tmax_4
+2026-12-11 21:45:53 | [OK] SENAMHI estaciones tmax_5
+2026-12-11 21:45:54 | [OK] SENAMHI estaciones tmax_6
+2026-12-11 21:45:54 | [OK] SENAMHI estaciones tmax_7
+2026-12-11 21:45:55 | [OK] SENAMHI estaciones tmax_8
+2026-12-11 21:45:55 | [OK] SENAMHI estaciones tmax_9
+2026-12-11 21:45:56 | [OK] SENAMHI estaciones tmax_10
+2026-12-11 21:45:56 | [OK] SENAMHI estaciones tmax_11
+2026-12-11 21:45:57 | [OK] SENAMHI estaciones tmax_12
+2026-12-11 21:45:57 | [OK] SENAMHI estaciones tmax_13
+2026-12-11 21:45:58 | [OK] SENAMHI estaciones tmax_14
+2026-12-11 21:45:59 | [OK] SENAMHI estaciones tmax_15
+2026-12-11 21:45:59 | [OK] SENAMHI estaciones tmin_1
+2026-12-11 21:46:00 | [OK] SENAMHI estaciones tmin_2
+2026-12-11 21:46:00 | [OK] SENAMHI estaciones tmin_3
+2026-12-11 21:46:01 | [OK] SENAMHI estaciones tmin_4
+2026-12-11 21:46:01 | [OK] SENAMHI estaciones tmin_5
+2026-12-11 21:46:02 | [OK] SENAMHI estaciones tmin_6
+2026-12-11 21:46:03 | [OK] SENAMHI estaciones tmin_7
+2026-12-11 21:46:07 | [OK] SENAMHI estaciones tmin_8
+2026-12-11 21:46:08 | [OK] SENAMHI estaciones tmin_9
+2026-12-11 21:46:08 | [OK] SENAMHI estaciones tmin_10
+2026-12-11 21:46:09 | [OK] SENAMHI estaciones tmin_11
+2026-12-11 21:46:09 | [OK] SENAMHI estaciones tmin_12
+2026-12-11 21:46:10 | [OK] SENAMHI estaciones tmin_13
+2026-12-11 21:46:11 | [OK] SENAMHI estaciones tmin_14
+2026-12-11 21:46:11 | [OK] SENAMHI estaciones tmin_15
+2026-12-11 21:46:12 | [OK] SENAMHI estaciones prec_1
+2026-12-11 21:46:12 | [OK] SENAMHI g_aviso:view_aviso
+2026-12-11 21:46:13 | [OK] SENAMHI g_prono_pp_24h:view_aviso24h
+2026-12-11 21:46:15 | [OK] SENAMHI g_acti_quebrada:view_av_activ_qdra
+2026-12-11 21:46:29 | [OK] SENAMHI spc:prono_mensual_poligono_tmax1
+2026-12-11 21:46:41 | [OK] SENAMHI spc:prono_mensual_poligono_tmin1
+2026-12-11 21:46:52 | [OK] SENAMHI spc:prono_mensual_poligono_pp1
+2026-12-11 21:47:06 | [OK] SENAMHI spc:prono_verano_poligono
+2026-12-11 21:47:07 | [OK] Ubigeos INEI
+2026-12-11 21:47:17 | [OK] INDECI emergencias por lluvias
+2026-12-11 21:47:17 |      INDECI: 20 reportes por lluvias en las últimas 48 h
+2026-12-11 21:47:27 | [OK] CENEPRED/SIGRID escenarios
+2026-12-11 21:47:27 |      SIGRID: 3 escenario(s) vigente(s)
+2026-12-11 21:47:37 |      Noticias: 360 leídas en 18 búsquedas
+2026-12-11 21:47:38 | [OK] Noticias de la zona (Google News, Bing News)
+2026-12-11 21:47:44 | [OK] Avisos SENAMHI vía INDECI (boletines)
+2026-12-11 21:47:44 |      Avisos vía INDECI: N° 510 ANCASH/CAJAMARCA/HUANUCO/JUNIN/LA LIBERTAD/LAMBAYEQUE/LIMA/PASCO/PIURA/TUMBES, N° 514 , N° 513 , N° 512 , N° 511 ANCASH/AREQUIPA/LIMA/MOQUEGUA/TACNA
+2026-12-11 21:47:46 | [OK] SENAMHI umbrales de lluvia
+2026-12-11 21:48:04 | [OK] SENAMHI pronóstico Tmin 10 días
+2026-12-11 21:48:04 |      Pronóstico: se reutiliza el de la franja 2026-12-11 20:00 (calculado 11/12 20:01)
+2026-12-11 21:48:04 | [OK] Pronóstico de lluvia y garúa (ECMWF, NOAA GFS)
+2026-12-11 21:48:04 | [OK] Alertas manuales
+2026-12-11 21:48:11 | HTML: docs/index.html
+2026-12-11 21:48:11 | Resumen: /home/runner/work/monitor-fen/monitor-fen/resumen_teams.txt
+2026-12-11 21:48:11 | Instalaciones: 41 | Nivel 1: 10 | Nivel 2: 28 | Nivel 3: 3 | Nivel 4: 0 | fuentes con error: 0
