@@ -1,4 +1,4 @@
-🌊 Monitor FEN · 11/12/2026
+🌊 Monitor FEN · 12/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
@@ -15,8 +15,8 @@ Instalaciones sobre Nivel 1 (31):
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 2.9 km (SENAMHI).
-• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 2.2 km (SENAMHI).
+• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 12/12 23:46 (último reporte: 11/12 23:46): Lluvia acumulada de varios días por encima del umbral en una estación a 2.9 km (SENAMHI).
+• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 12/12 23:46 (último reporte: 11/12 23:46): Lluvia acumulada de varios días por encima del umbral en una estación a 2.2 km (SENAMHI).
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -37,18 +37,3 @@ Instalaciones sobre Nivel 1 (31):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Posible activación de quebradas a 3.4 km de la tienda (SENAMHI).
 
 Resto de instalaciones (10): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• CD Lurín: 32.6° (+8.0°)
-• CD Villa El Salvador: 32.6° (+8.0°)
-• FLB Santa Anita: 32.6° (+8.0°)
-• FLB Puruchuco: 32.6° (+8.0°)
-• FLB Mall del Sur: 32.6° (+8.0°)
-• FLB Atocongo: 32.6° (+8.0°)
-• FLB Angamos: 31.2° (+5.2°)
-• FLB Miraflores: 31.2° (+5.2°)
-• FLB Salaverry: 31.2° (+5.2°)
-• FLB Jockey Plaza: 32.6° (+8.0°)
-• FLB San Isidro: 31.2° (+5.2°)
-• Oficinas SF San Isidro: 31.2° (+5.2°)
-• FLB MOLINA: 32.6° (+8.0°)
