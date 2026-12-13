@@ -36,12 +36,11 @@ Instalaciones sobre Nivel 1 (28):
 Resto de instalaciones (13): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Exp Huaraz: 15.7° (-5.9°)
-• CD Lurín: 28.7° (-5.6°)
-• CD Villa El Salvador: 30.2° (-4.1°)
-• FLB Santa Anita: 30.2° (-4.1°)
-• FLB Puruchuco: 28.7° (-5.6°)
-• FLB Mall del Sur: 30.2° (-4.1°)
-• FLB Atocongo: 30.2° (-4.1°)
-• FLB Jockey Plaza: 30.2° (-4.1°)
-• FLB MOLINA: 30.2° (-4.1°)
+• CD Lurín: 30.9° (-3.4°)
+• CD Villa El Salvador: 30.9° (-3.4°)
+• FLB Santa Anita: 30.9° (-3.4°)
+• FLB Puruchuco: 30.9° (-3.4°)
+• FLB Mall del Sur: 30.9° (-3.4°)
+• FLB Atocongo: 30.9° (-3.4°)
+• FLB Jockey Plaza: 30.9° (-3.4°)
+• FLB MOLINA: 30.9° (-3.4°)
