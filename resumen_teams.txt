@@ -3,10 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 21-2026 · 1 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (2):
-▲ FLB Piura Centro: Nivel 2 → Nivel 3 Alerta Roja – 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-▲ FLB Piura Mall Open: Nivel 2 → Nivel 3 Alerta Roja – 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-
 Instalaciones sobre Nivel 1 (19):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
@@ -31,17 +27,11 @@ Instalaciones sobre Nivel 1 (19):
 Resto de instalaciones (22): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Exp.Ayacucho: 24.0° (-9.0°)
 • CD Lurín: 26.1° (-4.8°)
 • CD Villa El Salvador: 26.1° (-4.8°)
 • FLB Santa Anita: 26.1° (-4.8°)
 • FLB Puruchuco: 26.1° (-4.8°)
 • FLB Mall del Sur: 26.1° (-4.8°)
 • FLB Atocongo: 26.1° (-4.8°)
-• FLB Angamos: 26.7° (-3.5°)
-• FLB Miraflores: 26.7° (-3.5°)
-• FLB Salaverry: 26.7° (-3.5°)
 • FLB Jockey Plaza: 26.1° (-4.8°)
-• FLB San Isidro: 26.7° (-3.5°)
-• Oficinas SF San Isidro: 26.7° (-3.5°)
 • FLB MOLINA: 26.1° (-4.8°)
