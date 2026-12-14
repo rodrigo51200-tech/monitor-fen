@@ -27,11 +27,3 @@ Instalaciones sobre Nivel 1 (21):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 15/12 17:22 (último reporte: 14/12 17:22): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (20): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Canete MP: 26.4° (-4.2°)
-• FLB Ica Mall: 28.8° (-6.6°)
-• FLB Exp Huaraz: 26.0° (+3.7°)
-• FLB Exp.Ayacucho: 26.0° (-7.0°)
-• FLB Arequipa (Cayma): 23.0° (-5.0°)
-• FLB Porongoche: 23.0° (-5.0°)
