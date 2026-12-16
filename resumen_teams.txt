@@ -5,8 +5,8 @@ Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (17):
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 16/12 19:24 (último reporte: 15/12 19:24): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:45 (último reporte: 16/12 11:45): Reporte de emergencia de INDECI por lluvias intensas a 1 km de la tienda (Castilla).
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:45 (último reporte: 16/12 11:45): Reporte de emergencia de INDECI por lluvias intensas a 3 km de la tienda (Castilla).
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias intensas a 1 km de la tienda (Castilla).
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias intensas a 3 km de la tienda (Castilla).
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Lluvia acumulada de varios días por encima del umbral en una estación a 6.7 km (SENAMHI).
 • FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -23,3 +23,11 @@ Instalaciones sobre Nivel 1 (17):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (24): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Chimbote: 30.0° (-4.5°)
+• FLB Canete MP: 25.9° (-5.9°)
+• FLB Ica Mall: 27.9° (-7.1°)
+• FLB Huancayo: 22.0° (-3.5°)
+• FLB Exp.Ayacucho: 27.0° (-5.0°)
+• FLB Pucallpa: 33.0° (-3.0°)
