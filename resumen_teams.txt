@@ -27,18 +27,3 @@ Instalaciones sobre Nivel 1 (21):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 08:59 (último reporte: 16/12 08:59): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (20): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• CD Lurín: 26.3° (-6.3°)
-• CD Villa El Salvador: 26.3° (-6.3°)
-• FLB Santa Anita: 26.3° (-6.3°)
-• FLB Puruchuco: 26.3° (-6.3°)
-• FLB Mall del Sur: 26.3° (-6.3°)
-• FLB Atocongo: 26.3° (-6.3°)
-• FLB Angamos: 26.8° (-4.4°)
-• FLB Miraflores: 26.8° (-4.4°)
-• FLB Salaverry: 26.8° (-4.4°)
-• FLB Jockey Plaza: 26.3° (-6.3°)
-• FLB San Isidro: 26.8° (-4.4°)
-• Oficinas SF San Isidro: 26.8° (-4.4°)
-• FLB MOLINA: 26.3° (-6.3°)
