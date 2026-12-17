@@ -3,22 +3,15 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-Instalaciones sobre Nivel 1 (5):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 18/12 14:12 (último reporte: 17/12 14:12): Aviso rojo de SENAMHI.
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 18/12 14:12 (último reporte: 17/12 14:12): Aviso rojo de SENAMHI.
-• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 14:12 (último reporte: 17/12 14:12): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 14:12 (último reporte: 17/12 14:12): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 14:12 (último reporte: 17/12 14:12): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+🔔 Cambios desde la última actualización (1):
+▲ FLB Chiclayo Mall: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
-Resto de instalaciones (36): Nivel 1 Alerta Verde – monitoreo preventivo.
+Instalaciones sobre Nivel 1 (6):
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+• FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 30.0° (-3.9°)
-• FLB Canete MP: 26.7° (-4.9°)
-• FLB Ica Mall: 28.3° (-7.1°)
-• FLB Exp.Ayacucho: 29.0° (-3.5°)
-• FLB Arequipa (Cayma): 25.0° (-4.8°)
-• FLB Porongoche: 25.0° (-4.8°)
-• FLB Iquitos: 30.0° (-3.6°)
-• FLB Pucallpa: 32.0° (-3.1°)
-• FLB Exp Tacna: 25.0° (-5.2°)
+Resto de instalaciones (35): Nivel 1 Alerta Verde – monitoreo preventivo.
