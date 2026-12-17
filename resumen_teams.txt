@@ -3,7 +3,11 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-Instalaciones sobre Nivel 1 (18):
+🔔 Cambios desde la última actualización (2):
+▲ FLB Arequipa (Cayma): Nivel 1 → Nivel 2 Alerta Amarilla – 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
+▲ FLB Porongoche: Nivel 1 → Nivel 2 Alerta Amarilla – 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
+
+Instalaciones sobre Nivel 1 (20):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -13,6 +17,8 @@ Instalaciones sobre Nivel 1 (18):
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
+• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -23,4 +29,4 @@ Instalaciones sobre Nivel 1 (18):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
-Resto de instalaciones (23): Nivel 1 Alerta Verde – monitoreo preventivo.
+Resto de instalaciones (21): Nivel 1 Alerta Verde – monitoreo preventivo.
