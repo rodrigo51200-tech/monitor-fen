@@ -4,14 +4,14 @@ Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (18):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 18/12 08:12 (último reporte: 17/12 08:12): Aviso rojo de SENAMHI.
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 18/12 08:12 (último reporte: 17/12 08:12): Aviso rojo de SENAMHI.
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 08:12 (último reporte: 17/12 08:12): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • CD Villa El Salvador (Zona Lima Metropolitana, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 08:12 (último reporte: 17/12 08:12): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -21,21 +21,6 @@ Instalaciones sobre Nivel 1 (18):
 • FLB Salaverry (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 17/12 11:15 (último reporte: 16/12 11:15): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 08:12 (último reporte: 17/12 08:12): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (23): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• CD Lurín: 26.4° (-6.0°)
-• CD Villa El Salvador: 26.4° (-6.0°)
-• FLB Santa Anita: 26.4° (-6.0°)
-• FLB Puruchuco: 26.4° (-6.0°)
-• FLB Mall del Sur: 26.4° (-6.0°)
-• FLB Atocongo: 26.4° (-6.0°)
-• FLB Angamos: 27.2° (-3.4°)
-• FLB Miraflores: 27.2° (-3.4°)
-• FLB Salaverry: 27.2° (-3.4°)
-• FLB Jockey Plaza: 26.4° (-6.0°)
-• FLB San Isidro: 27.2° (-3.4°)
-• Oficinas SF San Isidro: 27.2° (-3.4°)
-• FLB MOLINA: 26.4° (-6.0°)
