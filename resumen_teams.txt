@@ -12,14 +12,3 @@ Instalaciones sobre Nivel 1 (6):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 18/12 15:58 (último reporte: 17/12 15:58): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (35): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 30.0° (-3.9°)
-• FLB Canete MP: 26.7° (-4.9°)
-• FLB Ica Mall: 28.3° (-7.1°)
-• FLB Exp.Ayacucho: 29.0° (-3.5°)
-• FLB Arequipa (Cayma): 25.0° (-4.8°)
-• FLB Porongoche: 25.0° (-4.8°)
-• FLB Iquitos: 30.0° (-3.6°)
-• FLB Pucallpa: 32.0° (-3.1°)
-• FLB Exp Tacna: 24.0° (-6.2°)
