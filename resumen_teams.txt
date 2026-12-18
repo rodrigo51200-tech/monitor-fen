@@ -14,6 +14,5 @@ Instalaciones sobre Nivel 1 (6):
 Resto de instalaciones (35): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Exp Huaraz: 17.6° (-6.2°)
 • FLB Arequipa (Cayma): 28.2° (-3.2°)
 • FLB Exp Tacna: 24.0° (-6.6°)
