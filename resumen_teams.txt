@@ -3,25 +3,25 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (2):
-▼ FLB Piura Centro: Nivel 3 → Nivel 2 Alerta Amarilla – Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
-▼ FLB Trujillo CC: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
+🔔 Cambios desde la última actualización (1):
+▲ FLB Huanuco Op: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
-Instalaciones sobre Nivel 1 (12):
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+Instalaciones sobre Nivel 1 (13):
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso rojo de SENAMHI.
 • FLB Comas (Zona Lima Metropolitana, riesgo Medio) – Nivel 3 Alerta Roja: Reporte de emergencia de INDECI por lluvias en el distrito de la tienda.
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (Comas).
 • FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 6 km de la tienda (Comas).
-• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
-Resto de instalaciones (29): Nivel 1 Alerta Verde – monitoreo preventivo.
+Resto de instalaciones (28): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Trujillo CC: 35.6° (+3.8°)
