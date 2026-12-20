@@ -5,7 +5,7 @@ Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (14):
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso rojo de SENAMHI.
-• FLB Comas (Zona Lima Metropolitana, riesgo Medio) – Nivel 3 Alerta Roja: Reporte de emergencia de INDECI por lluvias en el distrito de la tienda.
+• FLB Comas (Zona Lima Metropolitana, riesgo Medio) – Nivel 3 Alerta Roja: Se mantiene hasta el 21/12 16:43 (último reporte: 20/12 16:43): Reporte de emergencia de INDECI por lluvias en el distrito de la tienda.
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -15,8 +15,8 @@ Instalaciones sobre Nivel 1 (14):
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (Comas).
-• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 6 km de la tienda (Comas).
+• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 21/12 16:43 (último reporte: 20/12 16:43): Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (Comas).
+• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 21/12 16:43 (último reporte: 20/12 16:43): Reporte de emergencia de INDECI por lluvias a 6 km de la tienda (Comas).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (27): Nivel 1 Alerta Verde – monitoreo preventivo.
