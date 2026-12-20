@@ -1,10 +1,7 @@
-🌊 Monitor FEN · 19/12/2026
+🌊 Monitor FEN · 20/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
-
-🔔 Cambios desde la última actualización (1):
-▼ FLB Porongoche: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
 
 Instalaciones sobre Nivel 1 (13):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 20/12 11:36 (último reporte: 19/12 11:36): Aviso rojo de SENAMHI.
@@ -22,7 +19,3 @@ Instalaciones sobre Nivel 1 (13):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (28): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Tarapoto: 36.6° (+3.0°)
-• FLB Exp Tacna: 28.5° (+4.5°)
