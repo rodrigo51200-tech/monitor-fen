@@ -21,18 +21,6 @@ Instalaciones sobre Nivel 1 (13):
 Resto de instalaciones (28): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Exp.Ayacucho: 24.5° (-11.3°)
-• CD Lurín: 27.4° (-6.1°)
-• CD Villa El Salvador: 27.4° (-6.1°)
-• FLB Santa Anita: 27.4° (-6.1°)
-• FLB Puruchuco: 27.4° (-6.1°)
-• FLB Mall del Sur: 27.4° (-6.1°)
-• FLB Atocongo: 27.4° (-6.1°)
-• FLB Angamos: 27.6° (-5.0°)
-• FLB Miraflores: 27.6° (-5.0°)
-• FLB Salaverry: 27.6° (-5.0°)
-• FLB Jockey Plaza: 27.4° (-6.1°)
-• FLB San Isidro: 27.6° (-5.0°)
-• Oficinas SF San Isidro: 27.6° (-5.0°)
-• FLB MOLINA: 27.4° (-6.1°)
+• FLB Trujillo CC: 35.6° (+3.8°)
+• FLB Exp.Ayacucho: 32.4° (-3.4°)
 • FLB Exp Tacna: 24.8° (-3.7°)
