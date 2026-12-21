@@ -1,4 +1,4 @@
-🌊 Monitor FEN · 20/12/2026
+🌊 Monitor FEN · 21/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.4 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
@@ -19,8 +19,3 @@ Instalaciones sobre Nivel 1 (13):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (28): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Trujillo CC: 35.6° (+3.8°)
-• FLB Exp.Ayacucho: 32.4° (-3.4°)
-• FLB Exp Tacna: 24.8° (-3.7°)
