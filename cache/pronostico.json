@@ -1440,11 +1440,11 @@
   "ecmwf": "21/12 00 UTC",
   "gfs": "21/12 00 UTC"
  },
- "error_lluvia": "",
+ "error_lluvia": "https://data.ecmwf.int/forecasts/20261221/00z/ifs/0p25/enfo/20261221000000-240h-enfo-ep.index: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
  "garua": {
   "estado": "sin_dato",
   "frase": "Sin reportes del aeropuerto Jorge Chávez."
  },
- "franja": "2026-12-21 04:00",
- "calculado": "21/12 05:17"
+ "franja": "2026-12-21 08:00",
+ "calculado": "21/12 08:18"
 }

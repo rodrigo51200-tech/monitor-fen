@@ -3,7 +3,22 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.0 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-Instalaciones sobre Nivel 1 (13):
+🔔 Cambios desde la última actualización (13):
+▲ FLB Merced: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
+▲ FLB Santa Anita: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 5 km de la tienda (San Juan De Lurigancho).
+▲ FLB Puruchuco: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 9 km de la tienda (San Juan De Lurigancho).
+▲ FLB San Miguel: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 10 km de la tienda (San Juan De Lurigancho).
+▲ FLB Centro Civico: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (San Juan De Lurigancho).
+▲ FLB Lima Centro: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
+▲ FLB Expo Lima Centro: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
+▲ FLB Angamos: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 9 km de la tienda (San Juan De Lurigancho).
+▲ FLB Salaverry: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 8 km de la tienda (San Juan De Lurigancho).
+▲ FLB Jockey Plaza: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+▲ FLB San Isidro: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+▲ Oficinas SF San Isidro: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+▲ FLB MOLINA: Nivel 1 → Nivel 2 Alerta Amarilla – Reporte de emergencia de INDECI por lluvias a 10 km de la tienda (San Juan De Lurigancho).
+
+Instalaciones sobre Nivel 1 (26):
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso rojo de SENAMHI.
 • FLB Comas (Zona Lima Metropolitana, riesgo Medio) – Nivel 3 Alerta Roja: Se mantiene hasta el 21/12 21:26 (último reporte: 20/12 21:26): Reporte de emergencia de INDECI por lluvias en el distrito de la tienda.
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
@@ -14,8 +29,28 @@ Instalaciones sobre Nivel 1 (13):
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 00:19 (último reporte: 21/12 00:19): Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (Comas).
-• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 00:19 (último reporte: 21/12 00:19): Reporte de emergencia de INDECI por lluvias a 6 km de la tienda (Comas).
+• FLB Santa Anita (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 5 km de la tienda (San Juan De Lurigancho).
+• FLB Puruchuco (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 9 km de la tienda (San Juan De Lurigancho).
+• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 6 km de la tienda (San Juan De Lurigancho).
+• FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
+• FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 10 km de la tienda (San Juan De Lurigancho).
+• FLB Centro Civico (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (San Juan De Lurigancho).
+• FLB Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
+• FLB Expo Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
+• FLB Angamos (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 9 km de la tienda (San Juan De Lurigancho).
+• FLB Salaverry (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 8 km de la tienda (San Juan De Lurigancho).
+• FLB Jockey Plaza (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+• FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+• Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
+• FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Reporte de emergencia de INDECI por lluvias a 10 km de la tienda (San Juan De Lurigancho).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 21/12 11:48 (último reporte: 20/12 11:48): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
-Resto de instalaciones (28): Nivel 1 Alerta Verde – monitoreo preventivo.
+Resto de instalaciones (15): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Trujillo CC: 32.6° (-3.0°)
+• FLB Cajamarca: 21.3° (-4.1°)
+• FLB Exp Huaraz: 16.6° (-8.3°)
+• FLB Huanuco Op: 20.2° (-8.5°)
+• FLB Exp Tacna: 29.6° (+4.8°)
