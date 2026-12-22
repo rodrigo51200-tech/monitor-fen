@@ -3,7 +3,10 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +6.0 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-Instalaciones sobre Nivel 1 (27):
+🔔 Cambios desde la última actualización (1):
+▼ FLB Comas: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
+
+Instalaciones sobre Nivel 1 (26):
 • FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 22/12 13:54 (último reporte: 21/12 13:54): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 22/12 22:10 (último reporte: 21/12 22:10): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -21,7 +24,6 @@ Instalaciones sobre Nivel 1 (27):
 • FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 6 km de la tienda (San Juan De Lurigancho).
 • FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
 • FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 10 km de la tienda (San Juan De Lurigancho).
-• FLB Comas (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 00:19 (último reporte: 21/12 00:19): Reporte de emergencia de INDECI por lluvias en el distrito de la tienda (hace 27 h).
 • FLB Centro Civico (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 4 km de la tienda (San Juan De Lurigancho).
 • FLB Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
 • FLB Expo Lima Centro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 3 km de la tienda (San Juan De Lurigancho).
@@ -32,4 +34,4 @@ Instalaciones sobre Nivel 1 (27):
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 7 km de la tienda (San Juan De Lurigancho).
 • FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 17:09 (último reporte: 21/12 17:09): Reporte de emergencia de INDECI por lluvias a 10 km de la tienda (San Juan De Lurigancho).
 
-Resto de instalaciones (14): Nivel 1 Alerta Verde – monitoreo preventivo.
+Resto de instalaciones (15): Nivel 1 Alerta Verde – monitoreo preventivo.
