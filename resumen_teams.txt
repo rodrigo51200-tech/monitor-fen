@@ -11,7 +11,7 @@ Instalaciones sobre Nivel 1 (27):
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 11:46 (último reporte: 21/12 11:46): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Canete MP (Zona Centro/Sur, riesgo Alto) – Nivel 2 Alerta Amarilla: Lluvia del día por encima del umbral en una estación a 4.6 km (SENAMHI).
+• FLB Canete MP (Zona Centro/Sur, riesgo Alto) – Nivel 2 Alerta Amarilla: Lluvia acumulada de varios días por encima del umbral en una estación a 4.6 km (SENAMHI).
 • FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 11:46 (último reporte: 21/12 11:46): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 22/12 11:46 (último reporte: 21/12 11:46): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
