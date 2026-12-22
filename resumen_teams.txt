@@ -35,8 +35,7 @@ Resto de instalaciones (15): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Cajamarca: 27.1° (+5.8°)
-• FLB Exp Huaraz: 19.9° (+3.3°)
-• FLB Iquitos: 30.4° (-4.0°)
+• FLB Exp Huaraz: 20.8° (+4.2°)
 • FLB Huanuco Op: 28.8° (+8.6°)
 • CD Lurín: 27.1° (-6.3°)
 • CD Villa El Salvador: 27.1° (-6.3°)
