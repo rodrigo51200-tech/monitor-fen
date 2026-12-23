@@ -40,7 +40,7 @@ Instalaciones sobre Nivel 1 (32):
 Resto de instalaciones (9): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 30.5° (-4.8°)
+• FLB Chimbote: 30.4° (-4.9°)
 • FLB Cajamarca: 23.1° (-4.0°)
 • FLB Ica Mall: 33.6° (-3.5°)
 • CD Lurín: 27.0° (-5.4°)
