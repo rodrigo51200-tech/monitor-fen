@@ -4,8 +4,8 @@ Mar frente a la costa norte (NOAA Niño 1+2): +6.0 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (35):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 24/12 13:31 (último reporte: 23/12 13:31): 5 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 24/12 13:31 (último reporte: 23/12 13:31): 5 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 4 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 4 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
@@ -43,6 +43,14 @@ Instalaciones sobre Nivel 1 (35):
 Resto de instalaciones (6): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 30.5° (-4.8°)
-• FLB Cajamarca: 23.1° (-4.0°)
-• FLB Ica Mall: 33.2° (-3.9°)
+• FLB Chimbote: 32.0° (-3.3°)
+• FLB Cajamarca: 24.0° (-3.1°)
+• FLB Canete MP: 26.4° (-5.2°)
+• FLB Ica Mall: 29.0° (-8.1°)
+• FLB Huancayo: 19.0° (-3.8°)
+• FLB Exp Huaraz: 27.0° (+6.2°)
+• FLB Exp.Ayacucho: 27.0° (-3.7°)
+• FLB Arequipa (Cayma): 22.0° (-7.2°)
+• FLB Porongoche: 22.0° (-7.2°)
+• FLB Cusco: 24.0° (-6.1°)
+• FLB Exp Tacna: 27.0° (-3.5°)
