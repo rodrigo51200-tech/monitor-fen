@@ -40,14 +40,6 @@ Instalaciones sobre Nivel 1 (32):
 Resto de instalaciones (9): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 31.0° (-4.3°)
-• FLB Cajamarca: 23.0° (-4.1°)
-• FLB Canete MP: 26.4° (-5.2°)
-• FLB Ica Mall: 29.0° (-8.1°)
-• FLB Huancayo: 19.0° (-3.8°)
-• FLB Exp Huaraz: 27.0° (+6.2°)
-• FLB Exp.Ayacucho: 27.0° (-3.7°)
-• FLB Arequipa (Cayma): 23.0° (-6.2°)
-• FLB Porongoche: 23.0° (-6.2°)
-• FLB Cusco: 23.0° (-7.1°)
-• FLB Exp Tacna: 27.0° (-3.5°)
+• FLB Chimbote: 30.5° (-4.8°)
+• FLB Cajamarca: 23.1° (-4.0°)
+• FLB Ica Mall: 33.2° (-3.9°)
