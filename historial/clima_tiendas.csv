@@ -3539,7 +3539,7 @@
 2026-12-23,P002102701,FLB Arequipa (Cayma),Centro/Sur,29.2,13.6,0.0,LA PAMPILLA (3 km),rojo,3,Medio Alto,3,0
 2026-12-23,P002101001,FLB Porongoche,Centro/Sur,29.2,14.1,0.0,LA PAMPILLA (2 km),rojo,3,Medio Alto,2,0
 2026-12-23,P002103201,FLB Cusco,Centro/Sur,30.1,10.5,0.0,PISAC (18 km),verde,1,Medio Alto,0,0
-2026-12-23,P002102901,FLB Merced,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,2,3
+2026-12-23,P002102901,FLB Merced,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,1,2
 2026-12-23,P004101702,FLB Iquitos,Oriente,30.4,23.4,22.8,PUNCHANA (7 km),amarillo,2,Alto,0,0
 2026-12-23,P004101301,FLB Pucallpa,Oriente,34.1,23.8,0.6,CALLERIA (55 km),verde,1,Alto,0,0
 2026-12-23,P004101601,FLB Huanuco Op,Oriente,28.8,15.0,0.0,HUANUCO (2 km),verde,1,Alto,0,0
@@ -3551,18 +3551,18 @@
 2026-12-23,P002100401,FLB Mega Plaza,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (9 km),amarillo,2,Medio Alto,1,2
 2026-12-23,P002101101,FLB Lima Norte (Plaza Norte),Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (7 km),amarillo,2,Medio Alto,1,2
 2026-12-23,P002102401,FLB Bellavista,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (6 km),amarillo,2,Medio,2,2
-2026-12-23,P002102801,FLB San Miguel,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (4 km),amarillo,2,Medio,3,3
+2026-12-23,P002102801,FLB San Miguel,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (4 km),amarillo,2,Medio,2,2
 2026-12-23,P002101901,FLB Mall del Sur,Lima Metropolitana,32.4,24.5,0.0,VON HUMBOLDT (9 km),amarillo,2,Medio,1,2
 2026-12-23,P002102501,FLB Atocongo,Lima Metropolitana,32.4,24.5,0.0,VON HUMBOLDT (9 km),amarillo,2,Medio,1,2
 2026-12-23,P002103101,FLB Comas,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (15 km),amarillo,2,Medio,1,2
-2026-12-23,P002101801,FLB Centro Civico,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (2 km),amarillo,2,Medio,2,3
-2026-12-23,P002102001,FLB Lima Centro,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,2,3
-2026-12-23,EXPO-LIMA-CENTRO,FLB Expo Lima Centro,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,2,3
+2026-12-23,P002101801,FLB Centro Civico,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (2 km),amarillo,2,Medio,1,2
+2026-12-23,P002102001,FLB Lima Centro,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,1,2
+2026-12-23,EXPO-LIMA-CENTRO,FLB Expo Lima Centro,Lima Metropolitana,31.0,25.6,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,1,2
 2026-12-23,P002102601,FLB Angamos,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (6 km),amarillo,2,Medio,2,2
 2026-12-23,P002100301,FLB Miraflores,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (6 km),amarillo,2,Medio,1,2
-2026-12-23,P002101501,FLB Salaverry,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (2 km),amarillo,2,Medio,2,3
+2026-12-23,P002101501,FLB Salaverry,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (2 km),amarillo,2,Medio,1,2
 2026-12-23,P002100201,FLB Jockey Plaza,Lima Metropolitana,32.4,24.5,0.0,VON HUMBOLDT (4 km),amarillo,2,Medio,1,2
-2026-12-23,P002100101,FLB San Isidro,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,3,3
-2026-12-23,CORP-SAN-ISIDRO,Oficinas SF San Isidro,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,3,3
+2026-12-23,P002100101,FLB San Isidro,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,2,2
+2026-12-23,CORP-SAN-ISIDRO,Oficinas SF San Isidro,Lima Metropolitana,31.0,25.7,0.0,CAMPO DE MARTE (3 km),amarillo,2,Medio,2,2
 2026-12-23,P002103801,FLB MOLINA,Lima Metropolitana,32.4,24.5,0.0,VON HUMBOLDT (1 km),amarillo,2,Bajo,1,2
 2026-12-23,P002304029,FLB Exp Tacna,Sur,30.5,20.3,0.0,JORGE BASADRE (1 km),amarillo,2,Bajo,2,2
