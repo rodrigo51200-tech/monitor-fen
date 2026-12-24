@@ -4,7 +4,7 @@ Mar frente a la costa norte (NOAA Niño 1+2): +6.0 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (37):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 24/12 23:14 (último reporte: 23/12 23:14): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 25/12 04:45 (último reporte: 24/12 04:45): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
@@ -46,22 +46,9 @@ Resto de instalaciones (4): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Chimbote: 36.2° (+5.7°)
-• FLB Ica Mall: 36.2° (+3.0°)
 • FLB Huancayo: 19.0° (-3.2°)
-• FLB Exp Huaraz: 18.2° (-3.7°)
 • FLB Exp.Ayacucho: 27.8° (-4.2°)
 • FLB Cusco: 23.5° (-5.6°)
 • FLB Tarapoto: 34.5° (+3.3°)
-• CD Lurín: 27.7° (-3.6°)
-• CD Villa El Salvador: 27.7° (-5.0°)
-• FLB Santa Anita: 27.7° (-5.0°)
-• FLB Puruchuco: 27.7° (-3.6°)
-• FLB Mall del Sur: 27.7° (-5.0°)
-• FLB Atocongo: 27.7° (-5.0°)
-• FLB Angamos: 27.6° (-5.1°)
-• FLB Miraflores: 27.6° (-5.1°)
-• FLB Salaverry: 27.6° (-5.1°)
-• FLB Jockey Plaza: 27.7° (-5.0°)
-• FLB San Isidro: 27.6° (-5.1°)
-• Oficinas SF San Isidro: 27.6° (-5.1°)
-• FLB MOLINA: 27.7° (-5.0°)
+• CD Lurín: 34.4° (+3.1°)
+• FLB Puruchuco: 34.4° (+3.1°)
