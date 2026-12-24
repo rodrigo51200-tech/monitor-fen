@@ -43,3 +43,13 @@ Instalaciones sobre Nivel 1 (37):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (4): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Ica Mall: 29.7° (-3.5°)
+• FLB Huancayo: 16.0° (-6.2°)
+• FLB Exp Huaraz: 27.0° (+5.1°)
+• FLB Exp.Ayacucho: 25.0° (-7.0°)
+• FLB Arequipa (Cayma): 22.0° (-6.2°)
+• FLB Porongoche: 22.0° (-5.4°)
+• FLB Cusco: 24.0° (-5.1°)
+• FLB Tarapoto: 35.0° (+3.8°)
