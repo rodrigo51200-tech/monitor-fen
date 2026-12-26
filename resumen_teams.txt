@@ -42,10 +42,3 @@ Instalaciones sobre Nivel 1 (36):
 • FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 27/12 07:23 (último reporte: 26/12 07:23): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (5): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Canete MP: 26.4° (-5.5°)
-• FLB Ica Mall: 26.8° (-8.6°)
-• FLB Exp.Ayacucho: 26.0° (-5.5°)
-• FLB Arequipa (Cayma): 23.0° (-4.8°)
-• FLB Porongoche: 23.0° (-5.1°)
