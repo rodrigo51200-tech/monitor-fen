@@ -41,9 +41,11 @@ Instalaciones sobre Nivel 1 (33):
 Resto de instalaciones (8): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 33.2° (-3.3°)
-• FLB Piura Mall Open: 33.2° (-3.3°)
-• FLB Exp.Ayacucho: 30.0° (+6.5°)
-• FLB Cusco: 20.2° (-5.0°)
-• FLB Pucallpa: 35.0° (+6.6°)
-• FLB Tarapoto: 26.4° (-8.2°)
+• FLB Chimbote: 31.0° (-4.1°)
+• FLB Canete MP: 25.4° (-6.1°)
+• FLB Huancayo: 19.0° (-4.6°)
+• FLB Exp Huaraz: 26.0° (+4.7°)
+• FLB Arequipa (Cayma): 20.0° (-4.8°)
+• FLB Porongoche: 20.0° (-4.5°)
+• FLB Cusco: 19.0° (-6.2°)
+• FLB Pucallpa: 32.0° (+3.6°)
