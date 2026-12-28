@@ -6,8 +6,8 @@ Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 Instalaciones sobre Nivel 1 (34):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 29/12 08:18 (último reporte: 28/12 08:18): Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 29/12 08:18 (último reporte: 28/12 08:18): Aviso rojo de SENAMHI.
-• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 29/12 09:03 (último reporte: 28/12 09:03): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 29/12 09:03 (último reporte: 28/12 09:03): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 29/12 08:18 (último reporte: 28/12 08:18): Aviso rojo de SENAMHI.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 29/12 08:18 (último reporte: 28/12 08:18): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 29/12 08:18 (último reporte: 28/12 08:18): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -46,16 +46,10 @@ Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Merced: 27.2° (-4.4°)
 • FLB Pucallpa: 35.0° (+6.6°)
 • FLB Tarapoto: 26.4° (-8.2°)
-• CD Lurín: 26.6° (-5.5°)
-• CD Villa El Salvador: 26.6° (-5.5°)
-• FLB Santa Anita: 26.6° (-5.5°)
-• FLB Puruchuco: 26.6° (-5.5°)
 • FLB Mega Plaza: 27.2° (-4.4°)
 • FLB Lima Norte (Plaza Norte): 27.2° (-4.4°)
 • FLB Bellavista: 27.2° (-4.4°)
 • FLB San Miguel: 27.2° (-4.4°)
-• FLB Mall del Sur: 26.6° (-5.5°)
-• FLB Atocongo: 26.6° (-5.5°)
 • FLB Comas: 27.2° (-4.4°)
 • FLB Centro Civico: 27.2° (-4.4°)
 • FLB Lima Centro: 27.2° (-4.4°)
@@ -63,7 +57,5 @@ Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Angamos: 27.2° (-4.4°)
 • FLB Miraflores: 27.2° (-4.4°)
 • FLB Salaverry: 27.2° (-4.4°)
-• FLB Jockey Plaza: 26.6° (-5.5°)
 • FLB San Isidro: 27.2° (-4.4°)
 • Oficinas SF San Isidro: 27.2° (-4.4°)
-• FLB MOLINA: 26.6° (-5.5°)
