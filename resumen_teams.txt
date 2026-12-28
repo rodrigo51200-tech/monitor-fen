@@ -40,13 +40,3 @@ Instalaciones sobre Nivel 1 (34):
 • FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 29/12 06:17 (último reporte: 28/12 06:17): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (7): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 32.0° (-4.5°)
-• FLB Piura Mall Open: 32.0° (-4.5°)
-• FLB Chimbote: 29.2° (-5.9°)
-• FLB Canete MP: 25.4° (-6.1°)
-• FLB Exp Huaraz: 14.0° (-7.3°)
-• FLB Cusco: 20.0° (-5.2°)
-• FLB Pucallpa: 32.0° (+3.6°)
-• FLB Tarapoto: 28.0° (-6.6°)
