@@ -43,20 +43,5 @@ Instalaciones sobre Nivel 1 (35):
 Resto de instalaciones (6): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Canete MP: 25.4° (-6.1°)
 • FLB Cusco: 20.2° (-5.0°)
-• FLB Merced: 27.2° (-4.4°)
-• FLB Pucallpa: 35.0° (+6.6°)
-• FLB Tarapoto: 26.4° (-8.2°)
-• FLB Mega Plaza: 27.2° (-4.4°)
-• FLB Lima Norte (Plaza Norte): 27.2° (-4.4°)
-• FLB Bellavista: 27.2° (-4.4°)
-• FLB San Miguel: 27.2° (-4.4°)
-• FLB Comas: 27.2° (-4.4°)
-• FLB Centro Civico: 27.2° (-4.4°)
-• FLB Lima Centro: 27.2° (-4.4°)
-• FLB Expo Lima Centro: 27.2° (-4.4°)
-• FLB Angamos: 27.2° (-4.4°)
-• FLB Miraflores: 27.2° (-4.4°)
-• FLB Salaverry: 27.2° (-4.4°)
-• FLB San Isidro: 27.2° (-4.4°)
-• Oficinas SF San Isidro: 27.2° (-4.4°)
