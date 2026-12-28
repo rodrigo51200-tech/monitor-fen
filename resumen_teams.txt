@@ -6,8 +6,8 @@ Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 Instalaciones sobre Nivel 1 (34):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 28/12 15:41 (último reporte: 27/12 15:41): Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 28/12 15:41 (último reporte: 27/12 15:41): Aviso rojo de SENAMHI.
-• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 28/12 19:31 (último reporte: 27/12 19:31): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 28/12 19:31 (último reporte: 27/12 19:31): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 28/12 18:56 (último reporte: 27/12 18:56): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 28/12 15:41 (último reporte: 27/12 15:41): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 28/12 15:41 (último reporte: 27/12 15:41): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -42,13 +42,6 @@ Instalaciones sobre Nivel 1 (34):
 Resto de instalaciones (7): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Chimbote: 28.2° (-5.7°)
-• FLB Canete MP: 26.3° (-4.2°)
-• FLB Ica Mall: 28.6° (-6.8°)
-• FLB Huancayo: 21.0° (-3.2°)
-• FLB Exp.Ayacucho: 26.0° (-6.1°)
-• FLB Arequipa (Cayma): 22.0° (-4.4°)
-• FLB Porongoche: 22.0° (-4.5°)
-• FLB Cusco: 20.0° (-5.0°)
-• FLB Pucallpa: 32.0° (-4.3°)
-• FLB Tarapoto: 29.0° (-7.2°)
+• FLB Ica Mall: 31.4° (-4.0°)
+• FLB Exp.Ayacucho: 23.5° (-8.6°)
+• FLB Pucallpa: 28.4° (-7.9°)
