@@ -4,10 +4,10 @@ Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (20):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 11:14 (último reporte: 29/12 11:14): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 11:14 (último reporte: 29/12 11:14): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
-• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
+• FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso rojo de SENAMHI.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -28,12 +28,13 @@ Instalaciones sobre Nivel 1 (20):
 Resto de instalaciones (21): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 36.3° (+3.1°)
-• FLB Piura Mall Open: 36.3° (+3.1°)
-• FLB Huancayo: 18.2° (-4.6°)
-• FLB Exp Huaraz: 15.4° (-8.5°)
-• FLB Exp.Ayacucho: 24.4° (-5.6°)
-• FLB Cusco: 24.0° (+3.8°)
-• FLB Pucallpa: 26.8° (-8.2°)
-• FLB Huanuco Op: 24.8° (-4.6°)
-• FLB Tarapoto: 30.6° (+4.2°)
+• FLB Chimbote: 31.0° (-4.2°)
+• FLB Canete MP: 25.4° (-5.9°)
+• FLB Ica Mall: 28.5° (-4.1°)
+• FLB Huancayo: 19.0° (-3.8°)
+• FLB Exp.Ayacucho: 21.0° (-9.0°)
+• FLB Arequipa (Cayma): 20.0° (-4.6°)
+• FLB Porongoche: 20.0° (-5.7°)
+• FLB Pucallpa: 30.0° (-5.0°)
+• FLB Huanuco Op: 24.0° (-5.4°)
+• FLB Tarapoto: 33.0° (+6.6°)
