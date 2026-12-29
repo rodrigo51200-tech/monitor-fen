@@ -3,24 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (16):
-▼ FLB Ica Mall: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Huancayo: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Merced: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Huanuco Op: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Santa Anita: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Mega Plaza: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Lima Norte (Plaza Norte): Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Bellavista: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB San Miguel: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Comas: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Centro Civico: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Lima Centro: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Expo Lima Centro: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Salaverry: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB San Isidro: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ Oficinas SF San Isidro: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-
 Instalaciones sobre Nivel 1 (20):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso rojo de SENAMHI.
@@ -46,25 +28,13 @@ Instalaciones sobre Nivel 1 (20):
 Resto de instalaciones (21): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 36.3° (+3.1°)
-• FLB Piura Mall Open: 36.3° (+3.1°)
-• FLB Huancayo: 18.2° (-4.6°)
-• FLB Exp Huaraz: 15.4° (-8.5°)
-• FLB Exp.Ayacucho: 24.4° (-5.6°)
-• FLB Cusco: 24.0° (+3.8°)
-• FLB Pucallpa: 26.8° (-8.2°)
-• FLB Huanuco Op: 24.8° (-4.6°)
-• FLB Tarapoto: 30.6° (+4.2°)
-• CD Lurín: 27.4° (-6.0°)
-• CD Villa El Salvador: 27.4° (-6.0°)
-• FLB Santa Anita: 27.4° (-6.0°)
-• FLB Puruchuco: 27.4° (-6.0°)
-• FLB Mall del Sur: 27.4° (-6.0°)
-• FLB Atocongo: 27.4° (-6.0°)
-• FLB Angamos: 28.0° (-4.1°)
-• FLB Miraflores: 28.0° (-4.1°)
-• FLB Salaverry: 28.0° (-4.1°)
-• FLB Jockey Plaza: 27.4° (-6.0°)
-• FLB San Isidro: 28.0° (-4.1°)
-• Oficinas SF San Isidro: 28.0° (-4.1°)
-• FLB MOLINA: 27.4° (-6.0°)
+• FLB Chimbote: 31.0° (-4.2°)
+• FLB Canete MP: 25.4° (-5.9°)
+• FLB Ica Mall: 28.5° (-4.1°)
+• FLB Huancayo: 19.0° (-3.8°)
+• FLB Exp.Ayacucho: 21.0° (-9.0°)
+• FLB Arequipa (Cayma): 20.0° (-4.6°)
+• FLB Porongoche: 20.0° (-5.7°)
+• FLB Pucallpa: 28.0° (-7.0°)
+• FLB Huanuco Op: 24.0° (-5.4°)
+• FLB Tarapoto: 33.0° (+6.6°)
