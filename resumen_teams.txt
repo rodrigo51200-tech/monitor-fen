@@ -11,7 +11,7 @@ Instalaciones sobre Nivel 1 (20):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso rojo de SENAMHI.
 • FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
 • FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 07:30 (último reporte: 29/12 07:30): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -35,6 +35,6 @@ Cambios fuertes de T. máx (≥3 °C vs ayer):
 • FLB Exp.Ayacucho: 21.0° (-9.0°)
 • FLB Arequipa (Cayma): 20.0° (-4.6°)
 • FLB Porongoche: 20.0° (-5.7°)
-• FLB Pucallpa: 28.0° (-7.0°)
+• FLB Pucallpa: 29.0° (-6.0°)
 • FLB Huanuco Op: 24.0° (-5.4°)
 • FLB Tarapoto: 33.0° (+6.6°)
