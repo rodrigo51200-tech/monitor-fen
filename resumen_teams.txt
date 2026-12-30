@@ -1,11 +1,11 @@
-🌊 Monitor FEN · 29/12/2026
+🌊 Monitor FEN · 30/12/2026
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (32):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 4 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 4 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 17:12 (último reporte: 29/12 17:12): 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
 • FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 17:12 (último reporte: 29/12 17:12): 3 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave y con mención de fuente oficial (noticias de las últimas 6 h).
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 3 Alerta Roja: Se mantiene hasta el 30/12 21:47 (último reporte: 29/12 21:47): Aviso rojo de SENAMHI.
@@ -38,12 +38,3 @@ Instalaciones sobre Nivel 1 (32):
 • FLB MOLINA (Zona Lima Metropolitana, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 30/12 21:47 (último reporte: 29/12 21:47): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (9): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Huancayo: 18.2° (-4.6°)
-• FLB Exp Huaraz: 15.4° (-8.5°)
-• FLB Exp.Ayacucho: 24.4° (-5.6°)
-• FLB Cusco: 24.0° (+3.8°)
-• FLB Pucallpa: 26.8° (-8.2°)
-• FLB Huanuco Op: 24.8° (-4.6°)
-• FLB Tarapoto: 30.6° (+4.2°)
