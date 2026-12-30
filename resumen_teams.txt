@@ -3,9 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (1):
-▼ FLB Pucallpa: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-
 Instalaciones sobre Nivel 1 (31):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 31/12 06:58 (último reporte: 30/12 06:58): Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 31/12 06:58 (último reporte: 30/12 06:58): Aviso rojo de SENAMHI.
@@ -42,12 +39,23 @@ Instalaciones sobre Nivel 1 (31):
 Resto de instalaciones (10): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 29.0° (-5.2°)
-• FLB Piura Mall Open: 29.0° (-5.2°)
-• FLB Chimbote: 30.0° (-3.1°)
-• FLB Canete MP: 25.2° (-4.9°)
-• FLB Ica Mall: 27.7° (-4.5°)
-• FLB Exp Huaraz: 24.0° (+8.6°)
-• FLB Cusco: 19.0° (-5.0°)
-• FLB Iquitos: 28.0° (-4.2°)
-• FLB Pucallpa: 31.0° (+4.2°)
+• FLB Piura Centro: 30.7° (-3.5°)
+• FLB Piura Mall Open: 30.7° (-3.5°)
+• FLB Cajamarca: 22.0° (-3.6°)
+• FLB Canete MP: 33.3° (+3.2°)
+• FLB Iquitos: 27.4° (-4.8°)
+• FLB Pucallpa: 32.7° (+5.9°)
+• FLB Tarapoto: 26.5° (-4.1°)
+• CD Lurín: 26.6° (-4.7°)
+• CD Villa El Salvador: 26.6° (-4.7°)
+• FLB Santa Anita: 26.6° (-4.7°)
+• FLB Puruchuco: 26.6° (-4.7°)
+• FLB Mall del Sur: 26.6° (-4.7°)
+• FLB Atocongo: 26.6° (-4.7°)
+• FLB Angamos: 27.0° (-4.4°)
+• FLB Miraflores: 27.0° (-4.4°)
+• FLB Salaverry: 27.0° (-4.4°)
+• FLB Jockey Plaza: 26.6° (-4.7°)
+• FLB San Isidro: 27.0° (-4.4°)
+• Oficinas SF San Isidro: 27.0° (-4.4°)
+• FLB MOLINA: 26.6° (-4.7°)
