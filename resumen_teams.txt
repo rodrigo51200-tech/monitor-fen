@@ -3,20 +3,6 @@ Estado ENFEN: s/d (Comunicado Oficial Enfen N° 22-2026 · 15 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
-🔔 Cambios desde la última actualización (12):
-▲ FLB Huancayo: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Exp.Ayacucho: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Cusco: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Merced: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Santa Anita: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB San Miguel: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Centro Civico: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Lima Centro: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Expo Lima Centro: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB Salaverry: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ FLB San Isidro: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-▲ Oficinas SF San Isidro: Nivel 1 → Nivel 2 Alerta Amarilla – Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-
 Instalaciones sobre Nivel 1 (32):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
