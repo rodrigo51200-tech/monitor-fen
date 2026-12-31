@@ -22,8 +22,8 @@ Instalaciones sobre Nivel 1 (35):
 • FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Santa Anita (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 31/12 23:53 (último reporte: 30/12 23:53): Lluvia acumulada de varios días por encima del umbral en una estación a 4.5 km (SENAMHI).
 • FLB Puruchuco (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 31/12 23:53 (último reporte: 30/12 23:53): Lluvia acumulada de varios días por encima del umbral en una estación a 4.7 km (SENAMHI).
-• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 01/01 09:10 (último reporte: 31/12 09:10): Posible activación de quebradas a 4.2 km de la tienda (SENAMHI).
-• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 01/01 09:10 (último reporte: 31/12 09:10): Posible activación de quebradas a 4.6 km de la tienda (SENAMHI).
+• FLB Mega Plaza (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Posible activación de quebradas a 4.2 km de la tienda (SENAMHI).
+• FLB Lima Norte (Plaza Norte) (Zona Lima Metropolitana, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Posible activación de quebradas a 4.6 km de la tienda (SENAMHI).
 • FLB Merced (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 31/12 11:59 (último reporte: 30/12 11:59): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
