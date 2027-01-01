@@ -1,13 +1,7 @@
-🌊 Monitor FEN · 31/12/2026
+🌊 Monitor FEN · 01/01/2027
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 23-2026 · 30 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
-
-🔔 Cambios desde la última actualización (4):
-▼ FLB Santa Anita: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Puruchuco: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB Jockey Plaza: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
-▼ FLB MOLINA: Nivel 2 → Nivel 1 Alerta Verde – Temporada de lluvias: monitoreo preventivo.
 
 Instalaciones sobre Nivel 1 (27):
 • FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
@@ -39,18 +33,3 @@ Instalaciones sobre Nivel 1 (27):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (14): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 35.0° (+5.6°)
-• FLB Piura Mall Open: 35.0° (+5.6°)
-• FLB Ica Mall: 35.2° (+5.4°)
-• FLB Exp.Ayacucho: 18.5° (-7.6°)
-• FLB Tarapoto: 32.6° (+6.1°)
-• CD Lurín: 32.8° (+3.7°)
-• CD Villa El Salvador: 32.8° (+3.7°)
-• FLB Santa Anita: 32.8° (+3.7°)
-• FLB Puruchuco: 32.8° (+3.7°)
-• FLB Mall del Sur: 32.8° (+3.7°)
-• FLB Atocongo: 32.8° (+3.7°)
-• FLB Jockey Plaza: 32.8° (+3.7°)
-• FLB MOLINA: 32.8° (+3.7°)
