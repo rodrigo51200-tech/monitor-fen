@@ -33,3 +33,16 @@ Instalaciones sobre Nivel 1 (27):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (14): Nivel 1 Alerta Verde – monitoreo preventivo.
+
+Cambios fuertes de T. máx (≥3 °C vs ayer):
+• FLB Piura Centro: 30.0° (-5.0°)
+• FLB Piura Mall Open: 30.0° (-5.0°)
+• FLB Chimbote: 30.0° (-4.6°)
+• FLB Cajamarca: 19.0° (-3.7°)
+• FLB Canete MP: 24.8° (-6.5°)
+• FLB Ica Mall: 28.1° (-7.1°)
+• FLB Huancayo: 18.0° (-3.2°)
+• FLB Exp.Ayacucho: 22.0° (+3.5°)
+• FLB Arequipa (Cayma): 22.0° (-4.2°)
+• FLB Porongoche: 22.0° (-4.2°)
+• FLB Cusco: 17.0° (-5.7°)
