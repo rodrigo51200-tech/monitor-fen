@@ -4,22 +4,22 @@ Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
 
 Instalaciones sobre Nivel 1 (26):
-• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso rojo de SENAMHI.
-• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso rojo de SENAMHI.
-• FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso rojo de SENAMHI.
-• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso rojo de SENAMHI.
+• FLB Piura Centro (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+• FLB Piura Mall Open (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+• FLB Chiclayo Mall (Zona Norte, riesgo Crítico) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
+• FLB Cajamarca (Zona Norte, riesgo Alto) – Nivel 3 Alerta Roja: Aviso rojo de SENAMHI.
 • FLB Arequipa (Cayma) (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/01 01:38 (último reporte: 01/01 01:38): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
 • FLB Porongoche (Zona Centro/Sur, riesgo Medio Alto) – Nivel 3 Alerta Roja: Se mantiene hasta el 02/01 01:38 (último reporte: 01/01 01:38): 2 medios confiables informan inundación o lluvias intensas en la zona de la tienda, hecho grave (noticias de las últimas 6 h).
-• FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Trujillo CC (Zona Norte, riesgo Crítico) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Iquitos (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Pucallpa (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Huanuco Op (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Tarapoto (Zona Oriente, riesgo Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • CD Villa El Salvador (Zona Lima Metropolitana, riesgo Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: 1 medio confiable informa inundación o lluvias intensas en la zona de la tienda (noticias de las últimas 6 h).
+• FLB Huancayo (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Huaraz (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp.Ayacucho (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Cusco (Zona Centro/Sur, riesgo Medio Alto) – Nivel 2 Alerta Amarilla: Aviso naranja de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Bellavista (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Miguel (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB Mall del Sur (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
@@ -29,17 +29,25 @@ Instalaciones sobre Nivel 1 (26):
 • FLB Salaverry (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • FLB San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 • Oficinas SF San Isidro (Zona Lima Metropolitana, riesgo Medio) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 11:45 (último reporte: 01/01 11:45): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
-• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Se mantiene hasta el 02/01 23:14 (último reporte: 01/01 23:14): Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
+• FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (15): Nivel 1 Alerta Verde – monitoreo preventivo.
 
 Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Trujillo CC: 30.0° (-3.2°)
-• FLB Chimbote: 31.0° (-3.6°)
-• FLB Canete MP: 24.8° (-6.5°)
-• FLB Ica Mall: 28.1° (-7.1°)
-• FLB Exp.Ayacucho: 22.0° (+3.5°)
-• FLB Arequipa (Cayma): 23.0° (-3.2°)
-• FLB Porongoche: 23.0° (-3.2°)
-• FLB Pucallpa: 26.0° (-8.1°)
-• FLB Huanuco Op: 30.0° (+3.5°)
+• FLB Piura Centro: 32.0° (-3.0°)
+• FLB Piura Mall Open: 32.0° (-3.0°)
+• FLB Exp Huaraz: 16.4° (-4.9°)
+• FLB Exp.Ayacucho: 26.6° (+8.1°)
+• CD Lurín: 27.2° (-5.6°)
+• CD Villa El Salvador: 27.2° (-5.6°)
+• FLB Santa Anita: 27.2° (-5.6°)
+• FLB Puruchuco: 27.2° (-5.6°)
+• FLB Mall del Sur: 27.2° (-5.6°)
+• FLB Atocongo: 27.2° (-5.6°)
+• FLB Angamos: 27.4° (-3.4°)
+• FLB Miraflores: 27.4° (-3.4°)
+• FLB Salaverry: 27.4° (-3.4°)
+• FLB Jockey Plaza: 27.2° (-5.6°)
+• FLB San Isidro: 27.4° (-3.4°)
+• Oficinas SF San Isidro: 27.4° (-3.4°)
+• FLB MOLINA: 27.2° (-5.6°)
