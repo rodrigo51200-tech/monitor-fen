@@ -1,4 +1,4 @@
-🌊 Monitor FEN · 01/01/2027
+🌊 Monitor FEN · 02/01/2027
 Estado ENFEN: s/d (Comunicado Oficial Enfen N° 23-2026 · 30 diciembre, 2026)
 Mar frente a la costa norte (NOAA Niño 1+2): +5.2 °C sobre lo normal
 Calendario Plan FEN: Fase 3 · Respuesta (octubre – marzo)
@@ -32,22 +32,3 @@ Instalaciones sobre Nivel 1 (26):
 • FLB Exp Tacna (Zona Sur, riesgo Bajo) – Nivel 2 Alerta Amarilla: Aviso amarillo de SENAMHI por lluvias que pueden activar quebradas.
 
 Resto de instalaciones (15): Nivel 1 Alerta Verde – monitoreo preventivo.
-
-Cambios fuertes de T. máx (≥3 °C vs ayer):
-• FLB Piura Centro: 32.0° (-3.0°)
-• FLB Piura Mall Open: 32.0° (-3.0°)
-• FLB Exp Huaraz: 16.4° (-4.9°)
-• FLB Exp.Ayacucho: 26.6° (+8.1°)
-• CD Lurín: 27.2° (-5.6°)
-• CD Villa El Salvador: 27.2° (-5.6°)
-• FLB Santa Anita: 27.2° (-5.6°)
-• FLB Puruchuco: 27.2° (-5.6°)
-• FLB Mall del Sur: 27.2° (-5.6°)
-• FLB Atocongo: 27.2° (-5.6°)
-• FLB Angamos: 27.4° (-3.4°)
-• FLB Miraflores: 27.4° (-3.4°)
-• FLB Salaverry: 27.4° (-3.4°)
-• FLB Jockey Plaza: 27.2° (-5.6°)
-• FLB San Isidro: 27.4° (-3.4°)
-• Oficinas SF San Isidro: 27.4° (-3.4°)
-• FLB MOLINA: 27.2° (-5.6°)
